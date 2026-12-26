@@ -37,17 +37,17 @@
   }, { passive: true });
   mark();
 
-  /* ---------- "Is 88 beats per minute normal?" ---------- */
+  /* ---------- "Is a heart rate of 88 normal?" ---------- */
   var strip = $('.strip');
   if (strip) {
     var LO = 40, HI = 130;
     var modes = [
       { lo: 60, hi: 100, band: 'Adults at rest: 60 to 100',
-        s: 'Not asked.', p: 'Not asked. This is a range for everyone.',
-        inside: 'Nothing to report.', above: 'High for an adult at rest. Flag it.', below: 'Low for an adult at rest. Flag it.' },
+        s: 'Ignored.', p: 'Ignored. This range is for every adult.',
+        inside: 'Normal. Nothing to report.', above: 'High for an adult at rest. Flag it.', below: 'Low for an adult at rest. Flag it.' },
       { lo: 56, hi: 74, band: 'This person: 56 to 74',
-        s: 'Not asked.', p: 'Usually between 56 and 74.',
-        inside: 'Nothing to report.', above: 'High for this person. Flag it.', below: 'Low for this person. Flag it.' },
+        s: 'Ignored.', p: 'Usually between 56 and 74.',
+        inside: 'Normal for this person. Nothing to report.', above: 'High for this person. Flag it.', below: 'Low for this person. Flag it.' },
       { lo: 72, hi: 94, band: 'This person, here: 72 to 94',
         s: 'A busy junction in heavy rain.', p: 'In moments like this, usually between 72 and 94.',
         inside: 'Normal for this person, here. Stay quiet.', above: 'High, even for this moment. Worth a gentle check.', below: 'Unusually low for this moment. Check the sensor first.' }
@@ -74,31 +74,10 @@
     draw();
   }
 
-  /* ---------- video tabs ---------- */
-  var tabs = $$('.tabs [role="tab"]');
-  var show = function (i, focus) {
-    tabs.forEach(function (t, k) {
-      var on = k === i, pane = document.getElementById(t.getAttribute('aria-controls'));
-      t.setAttribute('aria-selected', String(on));
-      t.tabIndex = on ? 0 : -1;
-      pane.hidden = !on;
-      if (!on) { var v = $('video', pane); if (v) v.pause(); }
-    });
-    if (focus) tabs[i].focus();
-  };
-  tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { show(i); });
-    t.addEventListener('keydown', function (e) {
-      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-      if (d) { e.preventDefault(); show((i + d + tabs.length) % tabs.length, true); }
-    });
-  });
-  if (tabs.length) show(0);
-
   /* ---------- chapters jump into the video ---------- */
   $$('.chapters button').forEach(function (b) {
     b.addEventListener('click', function () {
-      var v = $('video', b.closest('.pane')), t = Number(b.getAttribute('data-t'));
+      var v = $('video', b.closest('.pane, .vid')), t = Number(b.getAttribute('data-t'));
       var go = function () { v.currentTime = t; var p = v.play(); if (p && p.catch) p.catch(function () {}); };
       if (v.readyState >= 1) go();
       else { v.addEventListener('loadedmetadata', go, { once: true }); v.preload = 'metadata'; v.load(); }
@@ -139,6 +118,40 @@
     };
     steps.forEach(function (b, i) { b.addEventListener('click', function () { pick(i); }); });
     pick(0);
+  }
+
+  /* ---------- heart rate: finger sensor against camera ---------- */
+  var hr = $('#hr');
+  if (hr) {
+    var says = {
+      clean: ['Off by 1.4 beats on average.', 'With clean video, the camera follows the heart closely.'],
+      squeezed: ['Off by 22 beats on average.', 'The same video, saved the ordinary way. The tiny colour changes are mostly gone, and the camera often gets it wrong.'],
+      small: ['Off by 37 beats on average.', 'Now the face is also only 60 pixels wide. These numbers mean nothing.']
+    };
+    var series = {}, kind = 'clean', scrub = $('.plot input', hr), kinds = $$('.picks button', hr);
+    ['true', 'clean', 'squeezed', 'small'].forEach(function (k) { series[k] = hr.getAttribute('data-' + k).split(',').map(Number); });
+    var point = function () {
+      var i = Number(scrub.value), a = series['true'][i], b = series[kind][i];
+      $('#hr-a').textContent = a; $('#hr-b').textContent = b; $('#hr-s').textContent = i;
+      $('.cur', hr).style.left = i * 2 + '%';
+      scrub.setAttribute('aria-valuetext', i + ' seconds. Finger sensor ' + a + ', camera ' + b + ' beats per minute.');
+    };
+    var choose = function (k) {
+      kind = k;
+      kinds.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-k') === k)); });
+      $('#hr-line').setAttribute('points', series[k].map(function (v, i) { return i + ',' + (140 - v); }).join(' '));
+      var v = $('#hr-v'), strong = document.createElement('b');
+      strong.textContent = says[k][0]; v.textContent = ' ' + says[k][1]; v.insertBefore(strong, v.firstChild);
+      point();
+    };
+    kinds.forEach(function (b) { b.addEventListener('click', function () { choose(b.getAttribute('data-k')); }); });
+    scrub.addEventListener('input', point);
+    scrub.addEventListener('pointermove', function (e) {
+      if (e.pointerType !== 'mouse' || e.buttons) return;
+      var r = $('svg', hr).getBoundingClientRect();
+      scrub.value = Math.round(Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * 50); point();
+    });
+    choose('clean');
   }
 
   /* ---------- papers by topic ---------- */

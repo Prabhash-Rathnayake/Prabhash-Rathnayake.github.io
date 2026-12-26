@@ -56,7 +56,7 @@
         <li><a href="#papers">Papers</a></li>
         <li><a href="#products">Products</a></li>
         <li><a href="#awards">Awards</a></li>
-        <li><a href="#experience">Experience</a></li>
+        <li><a href="#experience">About me</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -70,7 +70,8 @@
     <div>
       <h1 id="hello">Prabhash Rathnayake</h1>
       <p class="say">I build systems that sense people, and work out what a signal means for that person, in that moment.</p>
-      <p class="who">I'm a PhD researcher at the University of Oulu, Finland. I work with smartwatches, ear-EEG, cameras and vehicle data. I build the sensing pipeline, train the models, test them on people they have never seen, and get the result running on a real device. I'm also the sole programmer of two commercial products.</p>
+      <p class="who">I'm a PhD researcher at the University of Oulu, Finland. I work with smartwatches, earbuds that pick up brain activity (ear-EEG), cameras and vehicle data. I build the sensing pipeline, train the models, test them on people they have never seen, and get the result running on a real device. I'm also the sole programmer of two commercial products.</p>
+      <p class="who">Before the PhD I designed electronics, worked in satellite TV, planned the radio frequencies of a national mobile network and looked after cloud systems. <a href="#experience">More about me</a></p>
       <p class="links">
         <a class="button" href="https://www.linkedin.com/in/PrabhashRathnayake/">Connect on LinkedIn</a>
         <a href="https://scholar.google.com/citations?user=mxRXI8oAAAAJ">Google Scholar</a>
@@ -85,8 +86,8 @@
 <section class="range" aria-labelledby="range-h">
   <div class="wrap">
     <div>
-      <h2 id="range-h">Is <span id="r-bpm">88</span> beats per minute normal?</h2>
-      <p class="soft">It depends on who, and on what is happening around them. That question is the core of my research. Pick a comparison, or drag the marker.</p>
+      <h2 id="range-h">Is a heart rate of <span id="r-bpm">88</span> normal?</h2>
+      <p class="soft">Heart rate is how many times your heart beats in a minute. Whether a number is normal depends on who you are, and on what is happening around you. Working that out is the core of my research. Pick a comparison, or drag the marker.</p>
       <div class="compare" role="group" aria-label="Compare the reading with">
         <button type="button" aria-pressed="true">Everyone</button>
         <button type="button" aria-pressed="false">This person</button>
@@ -105,15 +106,15 @@
           <div class="tick odd" style="left:66.67%"><span>100</span></div>
           <div class="tick" style="left:88.89%"><span>120</span></div>
         </div>
-        <label class="vh" for="r-in">Heart rate in beats per minute</label>
+        <label for="r-in">Heart rate, in beats per minute</label>
         <input id="r-in" type="range" min="40" max="130" step="1" value="88">
       </div>
       <dl class="spr" aria-live="polite">
-        <div class="s"><dt>Situation</dt><dd id="r-s">Not asked.</dd></div>
-        <div class="p"><dt>Person</dt><dd id="r-p">Not asked. This is a range for everyone.</dd></div>
-        <div class="r"><dt>Response</dt><dd id="r-r">Nothing to report.</dd></div>
+        <div class="s"><dt>Situation</dt><dd id="r-s">Ignored.</dd></div>
+        <div class="p"><dt>Person</dt><dd id="r-p">Ignored. This range is for every adult.</dd></div>
+        <div class="r"><dt>Response</dt><dd id="r-r">Normal. Nothing to report.</dd></div>
       </dl>
-      <p class="soft small" style="margin-top:14px">The personal ranges here are made up, to show the idea.</p>
+      <p class="soft small" style="margin-top:14px">The personal ranges here are made up, to show the idea. Situation, person, response: the projects below all work through the same three steps.</p>
     </div>
   </div>
 </section>
@@ -121,10 +122,10 @@
 <section class="glance" aria-label="At a glance">
   <div class="wrap">
     <ul>
-      <li><strong><a href="#hilas">HiLAS</a></strong>A real car that reads its driver through cameras, a smartwatch and ear-EEG. Watch a drive with the models running.</li>
-      <li><strong><a href="#museum">CaveTrack</a></strong>Following people through a museum room to see what holds their attention, with nothing to wear.</li>
+      <li><strong><a href="#hilas">HiLAS</a></strong>A real car that reads its driver through cameras, a smartwatch and earbuds. Two videos: a four-minute film and a five-minute real drive.</li>
+      <li><strong><a href="#museum">CaveTrack</a></strong>A planned study with a museum in Oulu: what holds a visitor's attention? Cameras watch the room, so nobody wears a device. Three-minute film.</li>
       <li><strong><a href="#papers">Nine papers</a></strong>On driver sensing, vehicle software, language models and 5G. Best paper runner-up, IEEE PerCom PhD Forum 2026.</li>
-      <li><strong><a href="#products">Two products</a></strong>NordForecast and Custodia. I programmed both, end to end.</li>
+      <li><strong><a href="#products">Two products</a></strong>NordForecast, for electricity prices, and Custodia, for safe whistleblowing. I programmed both, end to end.</li>
     </ul>
   </div>
 </section>
@@ -135,7 +136,7 @@
     <div class="split wide-l">
       <div class="stack">
         <h2 id="hilas-h">Cars read the road. HiLAS reads the driver.</h2>
-        <p class="lead">HiLAS (Human-in-the-Loop Automotive Sensing) is my PhD project. A test car carries a road camera, a cabin camera, a smartwatch and an ear-EEG headset. Software on board puts them on one clock with the car's own data, learns what is normal for this driver in this kind of place, and decides whether anything is worth saying.</p>
+        <p class="lead">HiLAS (Human-in-the-Loop Automotive Sensing) is my PhD project. A test car carries a road camera, a cabin camera, a smartwatch and earbuds that pick up brain activity (ear-EEG). Software on board puts them on one clock with the car's own data, learns what is normal for this driver in this kind of place, and decides whether anything is worth saying.</p>
       </div>
       <dl class="spr">
         <div class="s"><dt>Situation</dt><dd>The road camera, the map, the weather and the car's own data.</dd></div>
@@ -147,58 +148,48 @@
 
   <div class="stage">
     <div class="wrap">
-      <div class="tabs" role="tablist" aria-label="HiLAS videos">
-        <button type="button" role="tab" id="tab-replay" aria-controls="pane-replay" aria-selected="true">Drive replay, 5 min</button>
-        <button type="button" role="tab" id="tab-film" aria-controls="pane-film" aria-selected="false">Exhibition film, 4 min</button>
-        <button type="button" role="tab" id="tab-teaser" aria-controls="pane-teaser" aria-selected="false">Teaser, 30 s</button>
-      </div>
-
-      <div class="pane" id="pane-replay" role="tabpanel" aria-labelledby="tab-replay">
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-replay.webp" aria-label="Five-minute HiLAS drive replay, without sound">
-          <source src="assets/video/hilas-drive-replay.mp4" type="video/mp4">
-          <a href="assets/video/hilas-drive-replay.mp4">Download the drive replay</a>
-        </video>
-        <div>
-          <h3>Five minutes of a real drive in Oulu</h3>
-          <p>Recorded in the rain, then replayed with everything the system knew, second by second. The three models had never seen this driver. No sound.</p>
-          <div class="chapters">
-            <button type="button" data-t="19"><time>0:19</time><span>Red light ahead. The two models that see the road say 99% will stop. The one that sees only the driver says 28%.</span></button>
-            <button type="button" data-t="33"><time>0:33</time><span>The car stops, and a card checks the call.</span></button>
-            <button type="button" data-t="169"><time>2:49</time><span>A right turn, called four seconds early.</span></button>
-            <button type="button" data-t="275"><time>4:35</time><span>A left turn the models missed.</span></button>
-          </div>
-        </div>
-      </div>
-
-      <div class="pane" id="pane-film" role="tabpanel" aria-labelledby="tab-film">
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-film.webp" aria-label="HiLAS exhibition film, narrated, with captions on screen">
-          <source src="assets/video/hilas-exhibition-film.mp4" type="video/mp4">
-          <a href="assets/video/hilas-exhibition-film.mp4">Download the exhibition film</a>
-        </video>
-        <div>
-          <h3>The exhibition film</h3>
-          <p>Narrated, with captions. It starts with the sensors in the car and ends with a question we tested: where do AI agents belong?</p>
+      <h3 class="two">Two videos to watch</h3>
+      <p class="twosay">The film explains HiLAS in four minutes. The drive shows it at work for five, on real streets. <span class="jump"><a href="#film">1. The film</a> <a href="#drive">2. The drive</a></span></p>
+      <div class="duo">
+        <article class="vid" id="film">
+          <h4><b>1</b>The film: what HiLAS is</h4>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-film.webp" aria-label="Video 1 of 2. HiLAS exhibition film, four minutes, narrated, with captions on screen">
+            <source src="assets/video/hilas-exhibition-film.mp4" type="video/mp4">
+            <a href="assets/video/hilas-exhibition-film.mp4">Download the exhibition film</a>
+          </video>
+          <p><b>4 minutes, narrated, with captions.</b> Made for an exhibition. It starts with the sensors in the car and ends with a question we tested: where do AI agents belong?</p>
           <div class="chapters">
             <button type="button" data-t="13"><time>0:13</time><span>The sensors in the car</span></button>
             <button type="button" data-t="71"><time>1:11</time><span>Three models, one question: will it stop?</span></button>
             <button type="button" data-t="119"><time>1:59</time><span>Normal for this driver, here</span></button>
             <button type="button" data-t="138"><time>2:18</time><span>The agent and its five levels</span></button>
-            <button type="button" data-t="179"><time>2:59</time><span>On the driver's phone</span></button>
             <button type="button" data-t="195"><time>3:15</time><span>Where do AI agents belong in the car?</span></button>
           </div>
-        </div>
+        </article>
+        <article class="vid" id="drive">
+          <h4><b>2</b>The drive: five real minutes in Oulu</h4>
+          <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-replay.webp" aria-label="Video 2 of 2. Five-minute HiLAS drive replay, without sound">
+            <source src="assets/video/hilas-drive-replay.mp4" type="video/mp4">
+            <a href="assets/video/hilas-drive-replay.mp4">Download the drive replay</a>
+          </video>
+          <p><b>5 minutes, no sound, best in full screen.</b> A real drive in the rain, replayed with everything the system knew, second by second. The three models that predict the next move had never seen this driver.</p>
+          <div class="chapters">
+            <button type="button" data-t="19"><time>0:19</time><span>Red light ahead. The two models that see the road say 99%: the car will stop. The one that sees only the driver says 28%.</span></button>
+            <button type="button" data-t="33"><time>0:33</time><span>The car stops, and a card checks the call.</span></button>
+            <button type="button" data-t="169"><time>2:49</time><span>A right turn, called four seconds early.</span></button>
+            <button type="button" data-t="275"><time>4:35</time><span>A left turn the models missed.</span></button>
+          </div>
+        </article>
       </div>
-
-      <div class="pane" id="pane-teaser" role="tabpanel" aria-labelledby="tab-teaser">
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-teaser.webp" aria-label="Thirty-second HiLAS teaser, narrated, with captions on screen">
-          <source src="assets/video/hilas-teaser.mp4" type="video/mp4">
-          <a href="assets/video/hilas-teaser.mp4">Download the teaser</a>
-        </video>
-        <div>
-          <h3>The 30-second version</h3>
-          <p>The whole idea, quickly. With sound and captions.</p>
+      <details class="extra">
+        <summary>Only have 30 seconds? Watch the short teaser</summary>
+        <div class="vid">
+          <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-teaser.webp" aria-label="Thirty-second HiLAS teaser, narrated, with captions on screen">
+            <source src="assets/video/hilas-teaser.mp4" type="video/mp4">
+            <a href="assets/video/hilas-teaser.mp4">Download the teaser</a>
+          </video>
         </div>
-      </div>
+      </details>
     </div>
   </div>
 
@@ -292,13 +283,14 @@
   <div class="wrap">
     <div class="split wide-l">
       <div class="stack">
-        <h2 id="museum-h">What holds a visitor's attention, with nothing to wear</h2>
-        <p class="lead">CaveTrack follows people through a projection room with ordinary cameras, and estimates where they look and how engaged they are. I'm building it for a museum and science centre in Oulu. The first version runs on a public research dataset. A pilot in the museum is next.</p>
+        <h2 id="museum-h">What holds a museum visitor's attention?</h2>
+        <p class="lead">CaveTrack is a study we hope to run in Oulu, as a collaboration between <a href="https://www.museot.fi/en/museums/tiima">VISIO</a>, the room of moving pictures at the Tiima museum and science centre, and the University of Oulu. Cameras would follow people through the show and estimate how engaged they are, moment by moment. Nobody has to wear a device.</p>
+        <p>It is still a plan. Nothing has been recorded at VISIO. Everything measured below comes from public research data.</p>
       </div>
       <dl class="spr">
         <div class="s"><dt>Situation</dt><dd>What is on the walls and the floor, second by second.</dd></div>
-        <div class="p"><dt>Person</dt><dd>Position, head direction, gestures, expression, voice and pulse.</dd></div>
-        <div class="r"><dt>Response</dt><dd>Engagement, reported as attention, arousal and mood.</dd></div>
+        <div class="p"><dt>Person</dt><dd>Where you stand, where your head points, how much you move, your expression. Heart rate, if the picture allows it.</dd></div>
+        <div class="r"><dt>Response</dt><dd>Three scores: attention, arousal (calm or excited) and mood.</dd></div>
       </dl>
     </div>
   </div>
@@ -306,14 +298,21 @@
   <div class="stage">
     <div class="wrap">
       <div class="pane">
-        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-museum.webp" aria-label="Fifty-second CaveTrack teaser, without sound">
-          <source src="assets/video/museum-teaser.mp4" type="video/mp4">
-          <a href="assets/video/museum-teaser.mp4">Download the CaveTrack teaser</a>
+        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-museum.webp" aria-label="CaveTrack film, three minutes, narrated, with captions on screen">
+          <source src="assets/video/cavetrack-film.mp4" type="video/mp4">
+          <a href="assets/video/cavetrack-film.mp4">Download the CaveTrack film</a>
         </video>
         <div>
-          <h3>CaveTrack in 50 seconds</h3>
-          <p>Four cameras, one identity per person, and a live map of the room. Everything here is drawn from the tracker's own output. The camera pictures are left out to protect the people in the dataset. No sound.</p>
-          <p>It works in four passes: find and follow each person, read faces and hands, join the cameras, then measure.</p>
+          <h3>The whole idea in three minutes</h3>
+          <p>Narrated, with captions. No background needed.</p>
+          <div class="chapters">
+            <button type="button" data-t="16"><time>0:16</time><span>The room, and who is planning this</span></button>
+            <button type="button" data-t="45"><time>0:45</time><span>Seven cameras, no device to wear</span></button>
+            <button type="button" data-t="63"><time>1:03</time><span>Attention, arousal and mood</span></button>
+            <button type="button" data-t="95"><time>1:35</time><span>What already works</span></button>
+            <button type="button" data-t="112"><time>1:52</time><span>Reading a heartbeat from video</span></button>
+            <button type="button" data-t="158"><time>2:38</time><span>What comes next</span></button>
+          </div>
         </div>
       </div>
     </div>
@@ -324,38 +323,93 @@
       <div class="stack">
         <h3>What works so far</h3>
         <ul class="bullets">
-          <li>Ten people in one room, seen by four cameras: 96.4% tracking accuracy (MOTA), 98.2% on keeping identities (IDF1), and nobody swapped.</li>
-          <li>Position on the floor within 2.8 cm and head direction within 3.5°, both medians.</li>
-          <li>It runs on a laptop processor with off-the-shelf models and no fine-tuning.</li>
+          <li>Ten people in one room, seen by four cameras for 80 seconds. The software never mixed two of them up.</li>
+          <li>It knew where people stood to within 3 centimetres, and which way their heads pointed to within 4 degrees, in a typical moment.</li>
+          <li>It runs on a laptop processor, with ready-made models and no extra training.</li>
         </ul>
-        <p class="soft small">Measured on one sequence of the CMU Panoptic dataset. A public room with moving light will be harder, which is why there is a pilot.</p>
       </div>
-      <div>
-        <h3>What breaks: reading a pulse from video</h3>
-        <p style="margin-top:.55em">Each heartbeat changes skin colour by about 0.1%. Ordinary video compression throws that away. I measured how much before choosing any camera.</p>
-        <div class="chart" role="group" aria-label="Average heart-rate error in beats per minute. Clean video 1.4, compressed once 22.3, compressed twice 30.2, small face 36.6.">
-          <p class="soft small" style="margin-bottom:22px">Average heart-rate error, in beats per minute. Shorter is better.</p>
-          <div class="bars">
-            <div class="limit" aria-hidden="true"><i></i><em>5 bpm</em></div>
-            <div class="row" tabindex="0"><span>Clean video</span><div class="track"><div class="bar" style="--w:3.5%"><b>1.4</b></div></div><div class="tip" role="note">95% of readings within 5 beats</div></div>
-            <div class="row" tabindex="0"><span>Compressed once</span><div class="track"><div class="bar" style="--w:55.75%"><b>22.3</b></div></div><div class="tip" role="note">40% of readings within 5 beats</div></div>
-            <div class="row" tabindex="0"><span>Compressed twice</span><div class="track"><div class="bar" style="--w:75.5%"><b>30.2</b></div></div><div class="tip" role="note">21% of readings within 5 beats</div></div>
-            <div class="row" tabindex="0"><span>Face only 60 pixels wide</span><div class="track"><div class="bar" style="--w:91.5%"><b>36.6</b></div></div><div class="tip" role="note">6% of readings within 5 beats</div></div>
-          </div>
-        </div>
-        <details style="margin-top:20px">
-          <summary>The numbers and how I tested</summary>
+      <div class="stack">
+        <p class="soft">Measured on one recording from the public CMU Panoptic dataset. A public room with moving light will be harder, which is why the plan starts with a small pilot.</p>
+        <details>
+          <summary>The exact numbers</summary>
           <div class="inside">
             <table>
-              <thead><tr><th scope="col">Video</th><th scope="col">Error (bpm)</th><th scope="col">Within 5 bpm</th></tr></thead>
+              <thead><tr><th scope="col">What was measured</th><th scope="col">Result</th></tr></thead>
+              <tbody>
+                <tr><td>Tracking accuracy (MOTA)</td><td class="n">96.4%</td></tr>
+                <tr><td>Keeping identities (IDF1)</td><td class="n">98.2%</td></tr>
+                <tr><td>People swapped</td><td class="n">0</td></tr>
+                <tr><td>Position on the floor, median error</td><td class="n">2.8 cm</td></tr>
+                <tr><td>Head direction, median error</td><td class="n">3.5°</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <div class="split sub" id="pulse">
+      <div class="stack">
+        <h3>Can a camera read your heart rate?</h3>
+        <p>With every heartbeat your skin changes colour, by a fraction of one percent. You can't see it. A good camera can.</p>
+        <p>I tested how far that goes on an open dataset: people filmed by a webcam while they play a timed maths game, with a sensor on one finger to check against. In the three people I used, the heart beat 82 to 116 times a minute. A resting adult is usually between 60 and 100.</p>
+        <p>A museum is harder:</p>
+        <ul class="bullets">
+          <li><b>Light.</b> The room is dim, and the show keeps changing its colour.</li>
+          <li><b>Movement.</b> People walk, turn and talk.</li>
+          <li><b>Distance.</b> A face far from the camera is only a few pixels wide.</li>
+          <li><b>Compression.</b> Saving video the ordinary way throws tiny colour changes away.</li>
+          <li><b>Skin tone.</b> Published tests show lower accuracy on the darkest skin, so the pilot has to check that it works for everyone.</li>
+        </ul>
+        <p><b>So the first goal is modest:</b> to follow how heart rate rises and falls during the show, for as many visitors as we can. That already says something. When people follow the same story, their hearts tend to speed up and slow down together.</p>
+      </div>
+      <div>
+        <div class="hr" id="hr" data-true="97,100,100,100,95,88,88,88,88,102,102,102,102,87,86,86,86,87,101,103,104,105,105,104,82,82,83,84,86,96,100,103,105,107,107,106,104,99,94,92,91,91,91,91,92,94,95,95,94,92,91" data-clean="96,98,99,97,93,90,89,89,90,99,102,102,100,88,87,86,87,88,91,102,104,104,105,79,81,82,83,85,87,96,100,102,105,107,107,107,102,96,93,92,91,91,91,92,93,94,95,95,93,91,91" data-squeezed="97,130,130,63,81,82,82,84,86,89,90,90,90,89,86,85,84,84,107,107,105,67,70,72,74,77,81,83,83,97,100,103,105,107,107,107,94,94,93,91,91,90,91,92,93,95,96,97,99,103,104" data-small="52,50,50,50,51,53,56,58,77,78,78,99,98,95,92,92,45,54,54,72,71,62,62,74,74,71,69,68,68,68,69,86,85,85,57,59,62,63,64,68,56,56,56,64,65,89,92,93,93,92,70">
+          <div class="picks" role="group" aria-label="Kind of video">
+            <button type="button" data-k="clean" aria-pressed="true">Clean video</button>
+            <button type="button" data-k="squeezed" aria-pressed="false">Compressed video</button>
+            <button type="button" data-k="small" aria-pressed="false">Compressed, small face</button>
+          </div>
+          <div class="now">
+            <p class="a"><span>Finger sensor</span><b id="hr-a">105</b></p>
+            <p class="b"><span>Camera</span><b id="hr-b">104</b></p>
+            <p class="u">beats per minute,<br><span id="hr-s">21</span> seconds in</p>
+          </div>
+          <div class="plot">
+            <svg viewBox="0 0 50 100" preserveAspectRatio="none" role="img" aria-label="Heart rate of one person over 50 seconds, between 82 and 107 beats per minute. With clean video the camera line lies on top of the finger sensor line."><g class="g"><path d="M0 100H50"/><path d="M0 80H50"/><path d="M0 60H50"/><path d="M0 40H50"/><path d="M0 20H50"/><path d="M0 0H50"/></g><polyline class="a" points="0,43 1,40 2,40 3,40 4,45 5,52 6,52 7,52 8,52 9,38 10,38 11,38 12,38 13,53 14,54 15,54 16,54 17,53 18,39 19,37 20,36 21,35 22,35 23,36 24,58 25,58 26,57 27,56 28,54 29,44 30,40 31,37 32,35 33,33 34,33 35,34 36,36 37,41 38,46 39,48 40,49 41,49 42,49 43,49 44,48 45,46 46,45 47,45 48,46 49,48 50,49"/><polyline class="b" id="hr-line" points="0,44 1,42 2,41 3,43 4,47 5,50 6,51 7,51 8,50 9,41 10,38 11,38 12,40 13,52 14,53 15,54 16,53 17,52 18,49 19,38 20,36 21,36 22,35 23,61 24,59 25,58 26,57 27,55 28,53 29,44 30,40 31,38 32,35 33,33 34,33 35,33 36,38 37,44 38,47 39,48 40,49 41,49 42,49 43,48 44,47 45,46 46,45 47,45 48,47 49,49 50,49"/></svg>
+            <span class="y" style="bottom:0%">40</span><span class="y" style="bottom:20%">60</span><span class="y" style="bottom:40%">80</span><span class="y" style="bottom:60%">100</span><span class="y" style="bottom:80%">120</span><span class="y" style="bottom:100%">140</span><span class="x" style="left:0%">0</span><span class="x" style="left:20%">10</span><span class="x" style="left:40%">20</span><span class="x" style="left:60%">30</span><span class="x" style="left:80%">40</span><span class="x" style="left:100%">50</span>
+            <i class="cur" style="left:42%"></i>
+            <input type="range" min="0" max="50" step="1" value="21" aria-label="Move through the recording, in seconds">
+          </div>
+          <p class="axis soft small">Seconds. One person's heart rate, in beats per minute.</p>
+          <p class="verdict" id="hr-v" aria-live="polite"><b>Off by 1.4 beats on average.</b> With clean video, the camera follows the heart closely.</p>
+        </div>
+        <details style="margin-top:20px">
+          <summary>The numbers, and how I tested</summary>
+          <div class="inside">
+            <table>
+              <thead><tr><th scope="col">Video</th><th scope="col">Average error, beats per minute</th><th scope="col">Readings within 5 beats of the sensor</th></tr></thead>
               <tbody>
                 <tr><td>Clean</td><td class="n">1.4</td><td class="n">95%</td></tr>
                 <tr><td>Compressed once (H.264, CRF 20)</td><td class="n">22.3</td><td class="n">40%</td></tr>
                 <tr><td>Compressed twice</td><td class="n">30.2</td><td class="n">21%</td></tr>
-                <tr><td>Face 60 pixels wide</td><td class="n">36.6</td><td class="n">6%</td></tr>
+                <tr><td>Half size, face 60 pixels wide, compressed once</td><td class="n">36.6</td><td class="n">6%</td></tr>
               </tbody>
             </table>
-            <p class="small soft">Three people from the UBFC-rPPG dataset, 131 windows of ten seconds, POS method, compared with a pulse oximeter. It's a small test, and the pattern is clear. On the ten-person recording the pulse was unusable, so I left it out of the results.</p>
+            <p class="small soft">Three people from the <a href="https://sites.google.com/view/ybenezeth/ubfcrppg">UBFC-rPPG dataset</a>, 131 windows of ten seconds, POS method, compared with the finger sensor. The averages are for all three people, and the chart shows one of them. It's a small test. On the ten-person recording above, heart rate could not be read at all, so I left it out of the results.</p>
+          </div>
+        </details>
+        <details>
+          <summary>What other research says</summary>
+          <div class="inside">
+            <ul class="bullets small">
+              <li>Resting adults usually have a heart rate of 60 to 100. <a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/expert-answers/heart-rate/faq-20057979">Mayo Clinic</a></li>
+              <li>People who listen to the same story show heart rates that rise and fall together, and less so when they are distracted. <a href="https://doi.org/10.1016/j.celrep.2021.109692">Pérez et al., 2021</a></li>
+              <li>The camera signal weakens sharply as video is compressed. <a href="https://doi.org/10.1364/BOE.408471">Nowara et al., 2021</a></li>
+              <li>Accuracy drops for the darkest skin type. <a href="https://openaccess.thecvf.com/content_CVPRW_2020/html/w19/Nowara_A_Meta-Analysis_of_the_Impact_of_Skin_Tone_and_Gender_CVPRW_2020_paper.html">Nowara et al., 2020</a></li>
+              <li>Fast hearts and low light make it harder. <a href="https://doi.org/10.1038/s41746-025-02192-y">Acharya et al., 2025</a></li>
+              <li>The finer variation from one beat to the next is reliable mainly in people at rest, so it stays a later goal. <a href="https://doi.org/10.1016/j.ijcard.2012.03.119">Schäfer and Vagedes, 2013</a></li>
+            </ul>
           </div>
         </details>
       </div>
@@ -364,12 +418,12 @@
     <div class="split sub plan">
       <div>
         <h3>The plan for the room</h3>
-        <p style="margin-top:.55em">The pulse test set the rules: faces at least 100 pixels wide, and almost no compression. This is a draft for an assumed room of 16 by 9 metres. In simulation, at least two cameras see 91% of the floor.</p>
+        <p style="margin-top:.55em">The heart-rate test set the rules: faces at least 100 pixels wide in the picture, and almost no compression. This is a draft for an assumed room of 16 by 9 metres. In simulation, at least two cameras see 91% of the floor.</p>
         <ol>
           <li><b>Visit</b>Measure the room, the light and the sight lines.</li>
           <li><b>Install and calibrate</b>Every camera on one clock and one map.</li>
           <li><b>Scripted pilot</b>Five to ten volunteers follow a known script, so errors show.</li>
-          <li><b>Real visitors</b>With their consent.</li>
+          <li><b>Real visitors</b>With their consent. Measurements are kept. Video is deleted or blurred.</li>
         </ol>
       </div>
       <figure>
@@ -424,7 +478,7 @@
       <li><h3>Sensors drop out</h3><p>Every reading carries its age and a validity flag. A gap stays a gap, on screen and in the data. It is never quietly filled in.</p></li>
       <li><h3>Normal is personal</h3><p>Signals are compared with the driver's own range for this kind of place, learned during the drive.</p></li>
       <li><h3>The device is small</h3><p>The three driving models need about 4 milliseconds per prediction on one CPU thread. The on-board software runs on an NVIDIA Jetson.</p></li>
-      <li><h3>The signal is weaker than it looks</h3><p>I checked camera pulse against a pulse oximeter before building on it. One ordinary compression step took the error from 1.4 to 22.3 beats per minute.</p></li>
+      <li><h3>The signal is weaker than it looks</h3><p>Before building on heart rate from video, I checked it against a finger sensor. Clean video was off by 1.4 beats per minute on average. After one ordinary compression step it was off by 22.</p></li>
       <li><h3>What I want to work on next</h3><p>Learning from many sensors, then keeping most of the benefit when a person wears only one: a watch today, glasses tomorrow. I haven't built this yet. It is where my work is heading.</p></li>
     </ul>
   </div>
@@ -750,14 +804,15 @@
       <li class="stack">
         <h3>SPTechlabs and iHealth</h3>
         <p>SPTechlabs is the company I co-founded, and I built its website. Our project iHealth helps find diabetic eye disease from photographs of the retina, before sight is lost.</p>
-        <p><strong>My part.</strong> Co-founder and solution architect of iHealth, and the one who pitches it. Sameera Gamage leads the AI engineering.</p>
+        <p>We are part of the <a href="https://www.oulu.fi/en/projects/oyster-health-and-life-science-incubator">OYSTER incubator</a>, Oulu's programme for health and life science startups. We finished its pre-incubator in 2025.</p>
+        <p><strong>My part.</strong> Co-founder and solution architect of iHealth, and the one on stage: I delivered <a href="#awards">both winning pitches</a>. Sameera Gamage leads the AI engineering.</p>
         <p><a href="https://sptechlabs.si">sptechlabs.si</a></p>
         <a href="https://sptechlabs.si" tabindex="-1" aria-hidden="true"><img class="full" src="assets/img/sptechlabs.webp" width="1200" height="750" loading="lazy" alt=""></a>
       </li>
       <li class="stack">
         <h3>Ceyora Gems</h3>
-        <p>A website for a Sri Lankan house of gemstones and jewellery. The stones do the talking, and an enquiry is one tap away.</p>
-        <p><strong>My part.</strong> Design and build.</p>
+        <p>A Sri Lankan house of gemstones and jewellery that I co-own. On the website the stones do the talking, and an enquiry is one tap away.</p>
+        <p><strong>My part.</strong> Co-owner. I designed and built the website.</p>
         <p><a href="https://ceyoragems.com">ceyoragems.com</a></p>
         <a href="https://ceyoragems.com" tabindex="-1" aria-hidden="true"><img class="full" src="assets/img/ceyora-gems.webp" width="1200" height="750" loading="lazy" alt=""></a>
       </li>
@@ -768,7 +823,22 @@
 <!-- ============================ awards ============================ -->
 <section class="block" id="awards" aria-labelledby="awards-h">
   <div class="wrap">
-    <h2 id="awards-h">Prizes, and one pitch from a hole in the ice</h2>
+    <div class="stack measure">
+      <h2 id="awards-h">Two winning pitches, and one from a hole in the ice</h2>
+      <p class="lead">Both times our startup took first place, I delivered the winning pitch.</p>
+    </div>
+    <div class="duo won">
+      <article>
+        <img src="assets/img/slush-oulu-pitch.webp" width="1200" height="800" loading="lazy" alt="Prabhash Rathnayake on stage during the winning pitch at the Slush Oulu side event.">
+        <h3>First place, Slush Oulu 2025</h3>
+        <p><b>I delivered the winning pitch.</b> Community side event in Oulu, €1,000 for iHealth.</p>
+      </article>
+      <article>
+        <img src="assets/img/hehku-first-prize.webp" width="1200" height="877" loading="lazy" alt="Four people holding the Hehku first place board: €500 and a ticket to Arctic15.">
+        <h3>First place, Arktinen Hehku 2026</h3>
+        <p><b>I delivered the winning pitch.</b> Pitching competition in Salla, Lapland. €500 and a ticket to Arctic15.</p>
+      </article>
+    </div>
   </div>
   <div class="stage">
     <div class="wrap">
@@ -782,7 +852,7 @@
         <div>
           <h3>Polar Bear Pitching, Oulu 2026</h3>
           <p>You pitch from a hole in the ice, for as long as you can take it. I pitched iHealth.</p>
-          <p>The number beside the heart is my live pulse. It stayed around 150. For that person, in that moment, quite normal.</p>
+          <p>The number beside the heart is my own heart rate, live. It stayed around 150 beats per minute. For that person, in that moment, quite normal.</p>
           <p>5 min 39 s. Plays from YouTube when you press it.</p>
         </div>
       </div>
@@ -791,19 +861,13 @@
   <div class="wrap">
     <div class="wins" style="margin-top:clamp(34px,4vw,56px)">
       <ol>
-        <li><time>2026</time><div><b>First place, Arktinen Hehku pitching competition</b><span>Salla. €500 and a ticket to Arctic15.</span></div></li>
         <li><time>2026</time><div><b>Best paper runner-up, IEEE PerCom PhD Forum</b><span>For the HiLAS paper.</span></div></li>
-        <li><time>2025</time><div><b>First place, Slush Oulu community side event</b><span>€1,000 for iHealth.</span></div></li>
         <li><time>2024</time><div><b>First place, Kickstart business idea competition</b><span>University of Oulu.</span></div></li>
-        <li><time>2024</time><div><b>Health and Wellness Technology award</b><span>From Oyster Incubator in the Kickstart finals, for an AI baby-monitoring app.</span></div></li>
+        <li><time>2024</time><div><b>Health and Wellness Technology award</b><span>From the OYSTER incubator in the Kickstart finals, for an AI baby-monitoring app.</span></div></li>
         <li><time>2024</time><div><b>Second place, Hack4Health Oulu</b><span>An app that predicts asthma triggers.</span></div></li>
         <li><time>2022</time><div><b>Innovative Value Creator</b><span>HCL Technologies.</span></div></li>
       </ol>
-      <div class="shots">
-        <figure><img src="assets/img/slush-oulu-pitch.webp" width="1200" height="800" loading="lazy" alt="On stage during the winning pitch at the Slush Oulu side event."><figcaption>The winning pitch at the Slush Oulu side event, 2025</figcaption></figure>
-        <figure><img src="assets/img/slush-oulu-first-prize.webp" width="1200" height="800" loading="lazy" alt="Receiving the €1,000 first prize cheque on stage."><figcaption>First prize, Slush Oulu</figcaption></figure>
-        <figure><img src="assets/img/hehku-first-prize.webp" width="1200" height="877" loading="lazy" alt="Four people holding the Hehku first place board: €500 and a ticket to Arctic15."><figcaption>First place, Arktinen Hehku</figcaption></figure>
-      </div>
+      <figure class="shot"><img src="assets/img/slush-oulu-first-prize.webp" width="1200" height="800" loading="lazy" alt="Receiving the €1,000 first prize cheque on stage."><figcaption>First prize at the Slush Oulu side event, 2025</figcaption></figure>
     </div>
   </div>
 </section>
@@ -811,26 +875,47 @@
 <!-- ============================ experience ============================ -->
 <section class="block" id="experience" aria-labelledby="exp-h">
   <div class="wrap">
-    <h2 id="exp-h">From elephant fences to 5G to human sensing</h2>
-    <div class="split" style="margin-top:28px">
+    <div class="stack measure">
+      <h2 id="exp-h">From elephant fences to 5G to human sensing</h2>
+      <p class="lead">About me, in one line: I have followed signals for ten years. On circuit boards, from satellites, across a country's mobile network, through the cloud, and now from people.</p>
+    </div>
+    <ol class="path" aria-label="The fields I have worked in, by year">
+      <li><time>2016</time><b>Electronics</b><span>Electronic system designer</span></li>
+      <li><time>2017</time><b>Satellite TV</b><span>Broadcasting engineer, as a trainee</span></li>
+      <li><time>2018</time><b>Mobile networks</b><span>Radio frequency planning and optimisation engineer</span></li>
+      <li><time>2021</time><b>Cloud</b><span>Infrastructure specialist and team leader</span></li>
+      <li><time>2024</time><b>5G on the road</b><span>Network measurements for self-driving cars</span></li>
+      <li><time>2025</time><b>People</b><span>PhD on human-aware vehicles</span></li>
+    </ol>
+    <div class="split sub">
       <div>
-        <ul class="jobs">
-          <li><span class="when">2025–now</span><div><b>PhD researcher, University of Oulu</b><p>M3S research unit, Finland. Human-aware software-defined vehicles, supervised by Ella Peltonen.</p></div></li>
-          <li><span class="when">2024</span><div><b>Research project worker, University of Oulu</b><p>6G Visible project. Measured mobile networks for autonomous driving around Oulu, and built datasets from the results.</p></div></li>
-          <li><span class="when">2021–2023</span><div><b>Specialist, infrastructure and cloud, HCL Technologies</b><p>Level 2 team leader for Procter &amp; Gamble. Built KPI dashboards and health reports, ran the ServiceNow integration and trained the team.</p></div></li>
-          <li><span class="when">2018–2021</span><div><b>Radio network engineer, ZTE, Sri Lanka</b><p>Frequency planning and 2G, 3G and 4G performance for Hutch's national network. Coordinated its most urgent incidents for over a year, then moved to the Mobitel project.</p></div></li>
-          <li><span class="when">2016–2018</span><div><b>Research assistant, Arthur C. Clarke Institute, Sri Lanka</b><p>Electronics and embedded code: a patented method for recording true RMS voltage, a fence that keeps elephants and villages safely apart, irrigation control, and a PC oscilloscope for rural schools.</p></div></li>
-          <li><span class="when">2015–2018</span><div><b>Internships</b><p>Dish TV Lanka, Sri Lanka Mobitel and Fentons.</p></div></li>
+        <h3>Where I have worked</h3>
+        <ul class="jobs" style="margin-top:14px">
+          <li><span class="when">2025–now</span><div><b>PhD researcher</b><p>University of Oulu, Finland, M3S research unit. Human-aware software-defined vehicles, supervised by Ella Peltonen.</p></div></li>
+          <li><span class="when">Now</span><div><b>Co-founder and co-owner</b><p>SPTechlabs, now in the OYSTER incubator with iHealth, and Ceyora Gems, a house of gemstones and jewellery.</p></div></li>
+          <li><span class="when">2024</span><div><b>5G measurement for self-driving cars</b><p>Research project worker, University of Oulu, 6G Visible project. Measured mobile networks around Oulu and built datasets from the results.</p></div></li>
+          <li><span class="when">2021–2023</span><div><b>Cloud and infrastructure specialist</b><p>HCL Technologies. Level 2 team leader for Procter &amp; Gamble. Built KPI dashboards and health reports, ran the ServiceNow integration and trained the team.</p></div></li>
+          <li><span class="when">2018–2021</span><div><b>Radio frequency planning and optimisation engineer</b><p>ZTE, Sri Lanka. The frequency plan for Hutch's whole national network, and its 2G, 3G and 4G performance. Coordinated its most urgent incidents for over a year, then moved to the Mobitel project.</p></div></li>
+          <li><span class="when">2017–2018</span><div><b>Satellite broadcasting engineer, trainee</b><p>Dish TV Lanka. Watched over satellite downlinks, video compression and high-power amplifiers.</p></div></li>
+          <li><span class="when">2016–2018</span><div><b>Electronic system designer</b><p>Research assistant, Arthur C. Clarke Institute, Sri Lanka. Circuits and embedded code: a patented method for recording true RMS voltage, a fence that keeps elephants and villages safely apart, irrigation control, and a PC oscilloscope for rural schools.</p></div></li>
+          <li><span class="when">2015–2017</span><div><b>First steps</b><p>Security and surveillance systems at Fentons, then telecom engineering at Sri Lanka Mobitel, both as a trainee.</p></div></li>
         </ul>
       </div>
       <div>
-        <h3>Education</h3>
+        <h3>Certifications</h3>
+        <ul class="jobs" style="margin-top:14px">
+          <li class="old"><span class="when">2016</span><div><b>Oracle Certified Professional, Java SE 6 Programmer</b><p>Yes, Java 6: the one from 2006. I have been writing code for a while.</p></div></li>
+          <li><span class="when">2023</span><div><b>IBM Data Warehouse Engineer</b><p>Professional certificate, eight courses.</p></div></li>
+          <li><span class="when">2024</span><div><b>Google Analytics</b></div></li>
+          <li><span class="when">Microsoft</span><div><b>Azure AI Fundamentals (AI-900)</b></div></li>
+        </ul>
+        <h3 style="margin-top:44px">Education</h3>
         <ul class="jobs" style="margin-top:14px">
           <li><span class="when">2025–2029</span><div><b>PhD, Computer Science</b><p>University of Oulu</p></div></li>
           <li><span class="when">2023–2024</span><div><b>MSc, Information Processing Science</b><p>Business Analytics, University of Oulu. Grade average 4.4 of 5.</p></div></li>
           <li><span class="when">2018–2020</span><div><b>BSc (Hons), Computer Networks</b><p>University of Wolverhampton</p></div></li>
-          <li><span class="when">2014–2018</span><div><b>National Diploma in Engineering Sciences</b><p>Electronics and telecommunications, IET Sri Lanka</p></div></li>
           <li><span class="when">2016–2018</span><div><b>Professional Diploma in Software Engineering</b><p>Scottish Qualifications Authority</p></div></li>
+          <li><span class="when">2014–2018</span><div><b>National Diploma in Engineering Sciences</b><p>Electronics and telecommunications, IET Sri Lanka</p></div></li>
         </ul>
         <h3 style="margin-top:44px">What I work with</h3>
         <dl class="skills" style="margin-top:14px">
@@ -858,7 +943,7 @@
       <li><a href="https://orcid.org/0009-0007-9894-1579">ORCID</a></li>
       <li><a href="https://github.com/Prabhash-Rathnayake">GitHub</a></li>
     </ul>
-    <p class="fine">This page sets no cookies and tracks nobody. The Polar Bear pitch loads from YouTube only when you press play. Number plates in the drive videos are blurred, and the recorded driver appears only as a stick figure. Set in Overpass.</p>
+    <p class="fine">This page sets no cookies and tracks nobody. The Polar Bear pitch loads from YouTube only when you press play. Number plates in the drive videos are blurred, and the recorded driver appears only as a stick figure. The narrator in the films is an AI voice. Set in Overpass.</p>
   </div>
 </footer>
 </body>
