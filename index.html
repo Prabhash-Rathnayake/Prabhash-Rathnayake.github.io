@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prabhash Rathnayake | Systems that sense people</title>
+<meta name="description" content="PhD researcher at the University of Oulu. I build multimodal and wearable sensing systems that work out what a signal means for one person, in one moment. Also sole programmer of two commercial products.">
+<meta name="author" content="Prabhash Rathnayake">
+<meta name="theme-color" content="#EEF2F3">
+<link rel="canonical" href="https://prabhash-rathnayake.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prabhash-rathnayake.github.io/">
+<meta property="og:title" content="Prabhash Rathnayake">
+<meta property="og:description" content="I build systems that sense people, and work out what a signal means for that person, in that moment.">
+<meta property="og:image" content="https://prabhash-rathnayake.github.io/assets/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/overpass-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script src="assets/js/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Prabhash Rathnayake",
+  "url": "https://prabhash-rathnayake.github.io/",
+  "image": "https://prabhash-rathnayake.github.io/assets/img/prabhash-rathnayake.webp",
+  "jobTitle": "PhD researcher",
+  "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Oulu", "url": "https://www.oulu.fi/en" },
+  "knowsAbout": ["Multimodal sensing", "Wearable sensing", "Physiological signals", "Driver monitoring", "Edge AI", "Human-aware software-defined vehicles", "Cyberpsychology", "AI agents"],
+  "sameAs": [
+    "https://scholar.google.com/citations?user=mxRXI8oAAAAJ",
+    "https://orcid.org/0009-0007-9894-1579",
+    "https://www.linkedin.com/in/PrabhashRathnayake/",
+    "https://github.com/Prabhash-Rathnayake"
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="name" href="#main">Prabhash Rathnayake</a>
+    <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Sections">
+      <ul>
+        <li><a href="#hilas">HiLAS</a></li>
+        <li><a href="#museum">Museum</a></li>
+        <li><a href="#wearables">Wearables</a></li>
+        <li><a href="#agents">AI agents</a></li>
+        <li><a href="#papers">Papers</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hello">
+  <div class="wrap">
+    <div>
+      <h1 id="hello">Prabhash Rathnayake</h1>
+      <p class="say">I build systems that sense people, and work out what a signal means for that person, in that moment.</p>
+      <p class="who">I'm a PhD researcher at the University of Oulu, Finland. I work with smartwatches, ear-EEG, cameras and vehicle data. I build the sensing pipeline, train the models, test them on people they have never seen, and get the result running on a real device. I'm also the sole programmer of two commercial products.</p>
+      <p class="links">
+        <a class="button" href="https://www.linkedin.com/in/PrabhashRathnayake/">Connect on LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=mxRXI8oAAAAJ">Google Scholar</a>
+        <a href="https://github.com/Prabhash-Rathnayake">GitHub</a>
+        <a href="https://orcid.org/0009-0007-9894-1579">ORCID</a>
+      </p>
+    </div>
+    <img src="assets/img/prabhash-rathnayake.webp" width="800" height="959" alt="Portrait of Prabhash Rathnayake in a grey jacket" fetchpriority="high">
+  </div>
+</section>
+
+<section class="range" aria-labelledby="range-h">
+  <div class="wrap">
+    <div>
+      <h2 id="range-h">Is <span id="r-bpm">88</span> beats per minute normal?</h2>
+      <p class="soft">It depends on who, and on what is happening around them. That question is the core of my research. Pick a comparison, or drag the marker.</p>
+      <div class="compare" role="group" aria-label="Compare the reading with">
+        <button type="button" aria-pressed="true">Everyone</button>
+        <button type="button" aria-pressed="false">This person</button>
+        <button type="button" aria-pressed="false">This person, at a busy junction in the rain</button>
+      </div>
+    </div>
+    <div>
+      <div class="strip" data-mode="0">
+        <div class="scale">
+          <div class="band" style="left:22.22%;width:44.45%"><b>Adults at rest: 60 to 100</b></div>
+          <div class="stem" style="left:53.33%"></div>
+          <div class="axis"></div>
+          <div class="tick" style="left:0"><span>40</span></div>
+          <div class="tick odd" style="left:22.22%"><span>60</span></div>
+          <div class="tick" style="left:44.44%"><span>80</span></div>
+          <div class="tick odd" style="left:66.67%"><span>100</span></div>
+          <div class="tick" style="left:88.89%"><span>120</span></div>
+        </div>
+        <label class="vh" for="r-in">Heart rate in beats per minute</label>
+        <input id="r-in" type="range" min="40" max="130" step="1" value="88">
+      </div>
+      <dl class="spr" aria-live="polite">
+        <div class="s"><dt>Situation</dt><dd id="r-s">Not asked.</dd></div>
+        <div class="p"><dt>Person</dt><dd id="r-p">Not asked. This is a range for everyone.</dd></div>
+        <div class="r"><dt>Response</dt><dd id="r-r">Nothing to report.</dd></div>
+      </dl>
+      <p class="soft small" style="margin-top:14px">The personal ranges here are made up, to show the idea.</p>
+    </div>
+  </div>
+</section>
+
+<section class="glance" aria-label="At a glance">
+  <div class="wrap">
+    <ul>
+      <li><strong><a href="#hilas">HiLAS</a></strong>A real car that reads its driver through cameras, a smartwatch and ear-EEG. Watch a drive with the models running.</li>
+      <li><strong><a href="#museum">CaveTrack</a></strong>Following people through a museum room to see what holds their attention, with nothing to wear.</li>
+      <li><strong><a href="#papers">Nine papers</a></strong>On driver sensing, vehicle software, language models and 5G. Best paper runner-up, IEEE PerCom PhD Forum 2026.</li>
+      <li><strong><a href="#products">Two products</a></strong>NordForecast and Custodia. I programmed both, end to end.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ HiLAS ============================ -->
+<section class="block" id="hilas" aria-labelledby="hilas-h">
+  <div class="wrap">
+    <div class="split wide-l">
+      <div class="stack">
+        <h2 id="hilas-h">Cars read the road. HiLAS reads the driver.</h2>
+        <p class="lead">HiLAS (Human-in-the-Loop Automotive Sensing) is my PhD project. A test car carries a road camera, a cabin camera, a smartwatch and an ear-EEG headset. Software on board puts them on one clock with the car's own data, learns what is normal for this driver in this kind of place, and decides whether anything is worth saying.</p>
+      </div>
+      <dl class="spr">
+        <div class="s"><dt>Situation</dt><dd>The road camera, the map, the weather and the car's own data.</dd></div>
+        <div class="p"><dt>Person</dt><dd>Head and hands from the cabin camera, pulse from the watch, brain activity at the ear.</dd></div>
+        <div class="r"><dt>Response</dt><dd>Usually silence. Sometimes a cue on the dashboard, one calm sentence, or an alert.</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="wrap">
+      <div class="tabs" role="tablist" aria-label="HiLAS videos">
+        <button type="button" role="tab" id="tab-replay" aria-controls="pane-replay" aria-selected="true">Drive replay, 5 min</button>
+        <button type="button" role="tab" id="tab-film" aria-controls="pane-film" aria-selected="false">Exhibition film, 4 min</button>
+        <button type="button" role="tab" id="tab-teaser" aria-controls="pane-teaser" aria-selected="false">Teaser, 30 s</button>
+      </div>
+
+      <div class="pane" id="pane-replay" role="tabpanel" aria-labelledby="tab-replay">
+        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-replay.webp" aria-label="Five-minute HiLAS drive replay, without sound">
+          <source src="assets/video/hilas-drive-replay.mp4" type="video/mp4">
+          <a href="assets/video/hilas-drive-replay.mp4">Download the drive replay</a>
+        </video>
+        <div>
+          <h3>Five minutes of a real drive in Oulu</h3>
+          <p>Recorded in the rain, then replayed with everything the system knew, second by second. The three models had never seen this driver. No sound.</p>
+          <div class="chapters">
+            <button type="button" data-t="19"><time>0:19</time><span>Red light ahead. The two models that see the road say 99% will stop. The one that sees only the driver says 28%.</span></button>
+            <button type="button" data-t="33"><time>0:33</time><span>The car stops, and a card checks the call.</span></button>
+            <button type="button" data-t="169"><time>2:49</time><span>A right turn, called four seconds early.</span></button>
+            <button type="button" data-t="275"><time>4:35</time><span>A left turn the models missed.</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-film" role="tabpanel" aria-labelledby="tab-film">
+        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-film.webp" aria-label="HiLAS exhibition film, narrated, with captions on screen">
+          <source src="assets/video/hilas-exhibition-film.mp4" type="video/mp4">
+          <a href="assets/video/hilas-exhibition-film.mp4">Download the exhibition film</a>
+        </video>
+        <div>
+          <h3>The exhibition film</h3>
+          <p>Narrated, with captions. It starts with the sensors in the car and ends with a question we tested: where do AI agents belong?</p>
+          <div class="chapters">
+            <button type="button" data-t="13"><time>0:13</time><span>The sensors in the car</span></button>
+            <button type="button" data-t="71"><time>1:11</time><span>Three models, one question: will it stop?</span></button>
+            <button type="button" data-t="119"><time>1:59</time><span>Normal for this driver, here</span></button>
+            <button type="button" data-t="138"><time>2:18</time><span>The agent and its five levels</span></button>
+            <button type="button" data-t="179"><time>2:59</time><span>On the driver's phone</span></button>
+            <button type="button" data-t="195"><time>3:15</time><span>Where do AI agents belong in the car?</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pane" id="pane-teaser" role="tabpanel" aria-labelledby="tab-teaser">
+        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-teaser.webp" aria-label="Thirty-second HiLAS teaser, narrated, with captions on screen">
+          <source src="assets/video/hilas-teaser.mp4" type="video/mp4">
+          <a href="assets/video/hilas-teaser.mp4">Download the teaser</a>
+        </video>
+        <div>
+          <h3>The 30-second version</h3>
+          <p>The whole idea, quickly. With sound and captions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap sub">
+    <div class="split">
+      <div class="stack">
+        <h3>Reading the replay screen</h3>
+        <p class="soft">One moment from the drive, 8 minutes and 31 seconds in. Pick a number to see what it shows.</p>
+      </div>
+    </div>
+    <div class="screen" style="margin-top:22px">
+      <img src="assets/img/hilas-screen-explained.webp" width="1920" height="1080" loading="lazy" alt="The HiLAS replay screen: a wet street in Oulu seen through the windscreen, with panels for road context, predictions, the driver's posture and heart rate, and nine driver signals.">
+      <div class="zone east" aria-hidden="true" style="left:1.25%;top:10.2%;width:21.35%;height:24.3%"><span>1</span></div>
+      <div class="zone" aria-hidden="true" style="left:49.6%;top:2.05%;width:25.5%;height:6.5%;--y:50%"><span>2</span></div>
+      <div class="zone" aria-hidden="true" style="left:76.4%;top:2.2%;width:22.35%;height:33.7%"><span>3</span></div>
+      <div class="zone" aria-hidden="true" style="left:76.4%;top:37.2%;width:22.35%;height:22.5%"><span>4</span></div>
+      <div class="zone" aria-hidden="true" style="left:76.4%;top:60.6%;width:22.35%;height:31.2%"><span>5</span></div>
+      <div class="zone east" aria-hidden="true" style="left:1.25%;top:66.4%;width:24.5%;height:7.7%;--y:50%"><span>6</span></div>
+    </div>
+    <div class="key">
+      <button type="button"><b>1</b><b>Road context</b><span>Street type, speed limit, crossings and past injury accidents at this exact spot, plus the weather.</span></button>
+      <button type="button"><b>2</b><b>Speed and distance</b><span>The limit, the car's speed, and the metres left to the next signal and crossing.</span></button>
+      <button type="button"><b>3</b><b>Three models</b><span>Will the car stop? Turn? Which way? Blue sees the road, orange sees the road and the driver, violet sees only the driver.</span></button>
+      <button type="button"><b>4</b><b>The driver now</b><span>Posture, where the head points, hands on the wheel, heart rate against a personal baseline, and ear-EEG.</span></button>
+      <button type="button"><b>5</b><b>Nine signals, one person</b><span>Each dot is this driver, right now. The light band is what is expected of them here. A square shows if the sensor is working.</span></button>
+      <button type="button"><b>6</b><b>The check</b><span>After every call, a card says what really happened, right or wrong.</span></button>
+    </div>
+  </div>
+
+  <div class="wrap sub">
+    <h3>Four parts, one system</h3>
+    <ul class="parts">
+      <li class="stack">
+        <h4>Multi-agent replay</h4>
+        <p>A recorded drive becomes a place to ask questions. The road, the driver, the models and a team of AI agents play back together, so any decision can be checked afterwards. It taught us where agents help. They are good at explaining things to the driver. Timing and authority belong in ordinary code.</p>
+      </li>
+      <li class="stack">
+        <h4>Three models, side by side</h4>
+        <p>One sees only the road, one sees the road and the driver, one sees only the driver. Side by side, they show what body signals really add. All three were trained on 35 other drivers and answer in about 4 milliseconds on a single CPU thread. In this replay the driver signals added no measurable gain, and the screen says so.</p>
+      </li>
+      <li class="stack">
+        <h4>Driver-state agent</h4>
+        <p>It turns every signal into six plain dimensions: visual attention, posture, manual control, physiological activation, motor activity and situational demand. From those it works out load, risk and its own confidence, then picks one of five levels.</p>
+        <div class="ladder">
+          <div class="steps" role="group" aria-label="The five response levels">
+            <button type="button" style="--b:#EBD9E8;--t:#14232B;--h:58px" data-say="Monitor. The agent keeps watching and says nothing. This is the normal case."><small>L0</small>Monitor</button>
+            <button type="button" style="--b:#D8B4D3;--t:#14232B;--h:78px" data-say="Adapt. Still silent. It holds back information that can wait and simplifies the display."><small>L1</small>Adapt</button>
+            <button type="button" style="--b:#BF86B7;--t:#14232B;--h:98px" data-say="Advise. One calm sentence, worded by a language model: “Junction ahead, keep hands on the wheel.”"><small>L2</small>Advise</button>
+            <button type="button" style="--b:#8A2F7F;--t:#FFFFFF;--h:118px" data-say="Alert. “Eyes on the road.” Decided by fixed rules, never by a language model, so it arrives in time."><small>L3</small>Alert</button>
+            <button type="button" style="--b:#5C1C54;--t:#FFFFFF;--h:138px" data-say="Break. It suggests stopping at the next safe place. The driver can ignore it, mute it or put it off."><small>L4</small>Break</button>
+          </div>
+          <output aria-live="polite">Monitor. The agent keeps watching and says nothing. This is the normal case.</output>
+        </div>
+      </li>
+      <li class="stack">
+        <h4>Live adaptive assistant</h4>
+        <p>Once the agent has settled on a state, the TrustRoute phone app has it within 20 milliseconds. The driver chooses how much it talks: off, safety only, advice or talkative. In 32 minutes of driving, the agent spoke five times.</p>
+        <div>
+          <details>
+            <summary>How the data moves through the car</summary>
+            <div class="inside">
+              <p>Sensors publish through ROS 2 on an NVIDIA Jetson. Every reading joins a shared context ten times a second, together with its age and a flag that says whether it is still valid. The context goes out as 43 signals in the COVESA Vehicle Signal Specification, through Eclipse KUKSA. Any app in the car can then read driver state the same way it reads speed. The whole way, from a sensor to an app, takes about 53 milliseconds.</p>
+              <table>
+                <caption class="vh">Sensors in the test car</caption>
+                <thead><tr><th scope="col">Sensor</th><th scope="col">What it adds</th></tr></thead>
+                <tbody>
+                  <tr><td>Road camera</td><td>Traffic, signals, crossings</td></tr>
+                  <tr><td>Cabin camera</td><td>Head direction, posture, hands</td></tr>
+                  <tr><td>Galaxy Watch 6 Classic</td><td>Heart rate, wrist motion, position</td></tr>
+                  <tr><td>EMOTIV MN8 at the ear</td><td>Brain activity</td></tr>
+                  <tr><td>Vehicle CAN bus</td><td>The car's own data</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </details>
+          <details>
+            <summary>What the system does not claim</summary>
+            <div class="inside">
+              <p>Gaze is a zone estimated from the head. It isn't eye tracking. The panels compare behaviour with what is expected of this driver at this place. They don't measure fatigue or diagnose stress. The ear-EEG scores come from the maker's own software.</p>
+            </div>
+          </details>
+        </div>
+      </li>
+    </ul>
+    <p class="mine measure" style="margin-top:40px"><strong>My part.</strong> I wrote the software: on-board sensor fusion, the three models, the driver-state agent, the replay and the phone app. I ran the analysis and am first author on the papers. My supervisor is Ella Peltonen. The car, the data collection and several papers are shared work with the M3S research unit.</p>
+  </div>
+</section>
+
+<!-- ============================ CaveTrack ============================ -->
+<section class="block" id="museum" aria-labelledby="museum-h">
+  <div class="wrap">
+    <div class="split wide-l">
+      <div class="stack">
+        <h2 id="museum-h">What holds a visitor's attention, with nothing to wear</h2>
+        <p class="lead">CaveTrack follows people through a projection room with ordinary cameras, and estimates where they look and how engaged they are. I'm building it for a museum and science centre in Oulu. The first version runs on a public research dataset. A pilot in the museum is next.</p>
+      </div>
+      <dl class="spr">
+        <div class="s"><dt>Situation</dt><dd>What is on the walls and the floor, second by second.</dd></div>
+        <div class="p"><dt>Person</dt><dd>Position, head direction, gestures, expression, voice and pulse.</dd></div>
+        <div class="r"><dt>Response</dt><dd>Engagement, reported as attention, arousal and mood.</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="wrap">
+      <div class="pane">
+        <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-museum.webp" aria-label="Fifty-second CaveTrack teaser, without sound">
+          <source src="assets/video/museum-teaser.mp4" type="video/mp4">
+          <a href="assets/video/museum-teaser.mp4">Download the CaveTrack teaser</a>
+        </video>
+        <div>
+          <h3>CaveTrack in 50 seconds</h3>
+          <p>Four cameras, one identity per person, and a live map of the room. Everything here is drawn from the tracker's own output. The camera pictures are left out to protect the people in the dataset. No sound.</p>
+          <p>It works in four passes: find and follow each person, read faces and hands, join the cameras, then measure.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap sub">
+    <div class="split">
+      <div class="stack">
+        <h3>What works so far</h3>
+        <ul class="bullets">
+          <li>Ten people in one room, seen by four cameras: 96.4% tracking accuracy (MOTA), 98.2% on keeping identities (IDF1), and nobody swapped.</li>
+          <li>Position on the floor within 2.8 cm and head direction within 3.5°, both medians.</li>
+          <li>It runs on a laptop processor with off-the-shelf models and no fine-tuning.</li>
+        </ul>
+        <p class="soft small">Measured on one sequence of the CMU Panoptic dataset. A public room with moving light will be harder, which is why there is a pilot.</p>
+      </div>
+      <div>
+        <h3>What breaks: reading a pulse from video</h3>
+        <p style="margin-top:.55em">Each heartbeat changes skin colour by about 0.1%. Ordinary video compression throws that away. I measured how much before choosing any camera.</p>
+        <div class="chart" role="group" aria-label="Average heart-rate error in beats per minute. Clean video 1.4, compressed once 22.3, compressed twice 30.2, small face 36.6.">
+          <p class="soft small" style="margin-bottom:22px">Average heart-rate error, in beats per minute. Shorter is better.</p>
+          <div class="bars">
+            <div class="limit" aria-hidden="true"><i></i><em>5 bpm</em></div>
+            <div class="row" tabindex="0"><span>Clean video</span><div class="track"><div class="bar" style="--w:3.5%"><b>1.4</b></div></div><div class="tip" role="note">95% of readings within 5 beats</div></div>
+            <div class="row" tabindex="0"><span>Compressed once</span><div class="track"><div class="bar" style="--w:55.75%"><b>22.3</b></div></div><div class="tip" role="note">40% of readings within 5 beats</div></div>
+            <div class="row" tabindex="0"><span>Compressed twice</span><div class="track"><div class="bar" style="--w:75.5%"><b>30.2</b></div></div><div class="tip" role="note">21% of readings within 5 beats</div></div>
+            <div class="row" tabindex="0"><span>Face only 60 pixels wide</span><div class="track"><div class="bar" style="--w:91.5%"><b>36.6</b></div></div><div class="tip" role="note">6% of readings within 5 beats</div></div>
+          </div>
+        </div>
+        <details style="margin-top:20px">
+          <summary>The numbers and how I tested</summary>
+          <div class="inside">
+            <table>
+              <thead><tr><th scope="col">Video</th><th scope="col">Error (bpm)</th><th scope="col">Within 5 bpm</th></tr></thead>
+              <tbody>
+                <tr><td>Clean</td><td class="n">1.4</td><td class="n">95%</td></tr>
+                <tr><td>Compressed once (H.264, CRF 20)</td><td class="n">22.3</td><td class="n">40%</td></tr>
+                <tr><td>Compressed twice</td><td class="n">30.2</td><td class="n">21%</td></tr>
+                <tr><td>Face 60 pixels wide</td><td class="n">36.6</td><td class="n">6%</td></tr>
+              </tbody>
+            </table>
+            <p class="small soft">Three people from the UBFC-rPPG dataset, 131 windows of ten seconds, POS method, compared with a pulse oximeter. It's a small test, and the pattern is clear. On the ten-person recording the pulse was unusable, so I left it out of the results.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <div class="split sub plan">
+      <div>
+        <h3>The plan for the room</h3>
+        <p style="margin-top:.55em">The pulse test set the rules: faces at least 100 pixels wide, and almost no compression. This is a draft for an assumed room of 16 by 9 metres. In simulation, at least two cameras see 91% of the floor.</p>
+        <ol>
+          <li><b>Visit</b>Measure the room, the light and the sight lines.</li>
+          <li><b>Install and calibrate</b>Every camera on one clock and one map.</li>
+          <li><b>Scripted pilot</b>Five to ten volunteers follow a known script, so errors show.</li>
+          <li><b>Real visitors</b>With their consent.</li>
+        </ol>
+      </div>
+      <figure>
+        <svg viewBox="0 0 756 470" role="img" aria-labelledby="plan-t">
+          <title id="plan-t">Room seen from above. Four face cameras stand along the show wall and look into the room, one 360-degree camera hangs on each side wall, and one wide camera hangs on the back wall.</title>
+          <rect x="50" y="50" width="640" height="360" fill="#F9FBFB" stroke="#47585F" stroke-width="2"/>
+          <g fill="#1F6FB5" fill-opacity=".13">
+            <path d="M370 410 71.5 90H668.5Z"/>
+            <path d="M50 90A140 140 0 0 1 50 370Z"/>
+            <path d="M690 90A140 140 0 0 0 690 370Z"/>
+          </g>
+          <g fill="#C8611A" fill-opacity=".19">
+            <path d="M150 50 44 270H256Z" clip-path="url(#room)"/>
+            <path d="M302 50 197 270H407Z"/>
+            <path d="M438 50 333 270H543Z"/>
+            <path d="M590 50 485 270H696Z" clip-path="url(#room)"/>
+          </g>
+          <clipPath id="room"><rect x="50" y="50" width="640" height="360"/></clipPath>
+          <rect x="50" y="42" width="640" height="10" fill="#14232B"/>
+          <g fill="#C8611A" stroke="#fff" stroke-width="3">
+            <circle cx="150" cy="54" r="15"/><circle cx="302" cy="54" r="15"/><circle cx="438" cy="54" r="15"/><circle cx="590" cy="54" r="15"/>
+          </g>
+          <g fill="#1F6FB5" stroke="#fff" stroke-width="3">
+            <circle cx="52" cy="230" r="15"/><circle cx="688" cy="230" r="15"/><rect x="354" y="394" width="32" height="28" rx="4"/>
+          </g>
+          <g font-family="Overpass, sans-serif" font-weight="800" font-size="25" fill="#14232B">
+            <text x="143" y="102">A</text><text x="295" y="102">A</text><text x="431" y="102">A</text><text x="583" y="102">A</text>
+            <text x="76" y="239">B</text><text x="646" y="239">B</text><text x="362" y="380">C</text>
+          </g>
+          <g font-family="Overpass, sans-serif" font-weight="600" font-size="23" fill="#14232B">
+            <text x="370" y="28" text-anchor="middle">Wall with the show</text>
+            <text x="370" y="452" text-anchor="middle">16 m</text><text x="703" y="190">9 m</text>
+          </g>
+        </svg>
+        <figcaption><b>A</b> four face cameras at the foot of the wall, 0.4 m high. <b>B</b> two 360° cameras, 3.5 m up. <b>C</b> one wide camera at the back, 4 m up.</figcaption>
+      </figure>
+    </div>
+    <p class="mine measure" style="margin-top:40px"><strong>My part.</strong> I wrote the tracking, measuring and validation code, ran the tests, and drew up the camera plan and the pilot.</p>
+  </div>
+</section>
+
+<!-- ============================ wearables ============================ -->
+<section class="carry" id="wearables" aria-labelledby="wear-h">
+  <div class="wrap">
+    <div class="stack measure">
+      <h2 id="wear-h">What carries over to sensors people wear</h2>
+      <p class="lead">A watch, a pair of glasses and an earbud run into the same problems as a car or a museum. Here is what I have built or measured for each one.</p>
+    </div>
+    <ul class="fails">
+      <li><h3>The model meets someone new</h3><p>My driver models are judged on people who were not in the training data. That is how I could see, in the replay above, that the driver's body signals added nothing measurable. I put that on the screen.</p></li>
+      <li><h3>Wrist, ear and camera keep their own time</h3><p>HiLAS lines up a watch, an ear-EEG headset, two cameras and the car's data on one clock, ten times a second.</p></li>
+      <li><h3>Sensors drop out</h3><p>Every reading carries its age and a validity flag. A gap stays a gap, on screen and in the data. It is never quietly filled in.</p></li>
+      <li><h3>Normal is personal</h3><p>Signals are compared with the driver's own range for this kind of place, learned during the drive.</p></li>
+      <li><h3>The device is small</h3><p>The three driving models need about 4 milliseconds per prediction on one CPU thread. The on-board software runs on an NVIDIA Jetson.</p></li>
+      <li><h3>The signal is weaker than it looks</h3><p>I checked camera pulse against a pulse oximeter before building on it. One ordinary compression step took the error from 1.4 to 22.3 beats per minute.</p></li>
+      <li><h3>What I want to work on next</h3><p>Learning from many sensors, then keeping most of the benefit when a person wears only one: a watch today, glasses tomorrow. I haven't built this yet. It is where my work is heading.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ AI agents and people ============================ -->
+<section class="block" id="agents" aria-labelledby="agents-h">
+  <div class="wrap">
+    <div class="split wide-l">
+      <div class="stack">
+        <h2 id="agents-h">When AI agents meet, do they behave like us?</h2>
+        <p class="lead">People act differently in a group, and differently again online. Social psychology has studied this for decades. We put the same questions to AI agents, and compare what they do with what people do.</p>
+        <p>This is cyberpsychology, the study of people online, carried over to machines. I work on it with Rosanna Guadagno and Rodrigo Ortega-Casellas (University of Oulu) and Judd Bradbury (University of Texas at Dallas). My special interest is the agents, and the social behaviour that appears when many of them act together.</p>
+      </div>
+      <dl class="spr">
+        <div class="s"><dt>Situation</dt><dd>The question before, the role it was given, the other agents around it.</dd></div>
+        <div class="p"><dt>Person</dt><dd>Here, an AI agent, measured with questionnaires written for people.</dd></div>
+        <div class="r"><dt>Response</dt><dd>What it answers, and what it refuses to answer.</dd></div>
+      </dl>
+    </div>
+    <ul class="work">
+      <li><span class="state">Published</span><div>
+        <h3>Ask one question at a time</h3>
+        <p>A model's earlier answers leak into its later ones, so we send every question as a separate request. With 13 models, the answers shifted with the model and with the role it was asked to play. Even a refusal turned out to be worth measuring.</p>
+        <p class="get"><a href="https://ceur-ws.org/Vol-4309/paper01.pdf">Paper (PDF)</a> <a href="https://github.com/Prabhash-Rathnayake/context-independent-llm-sampling">Code</a></p>
+      </div></li>
+      <li><span class="state">Submitted</span><div>
+        <h3>The identity of a model</h3>
+        <p>A framework for profiling the identity of a large language model.</p>
+      </div></li>
+      <li><span class="state">Submitted</span><div>
+        <h3>The personality of a model</h3>
+        <p>Personality profiles of language models, made with the tools psychologists use for people.</p>
+      </div></li>
+      <li><span class="state">Ongoing</span><div>
+        <h3>Agents in a group</h3>
+        <p>How agents behave together, set beside what social psychology knows about people.</p>
+      </div></li>
+      <li><span class="state">Ongoing</span><div>
+        <h3>A game about health information online</h3>
+        <p>A video game study led by Rodrigo Ortega-Casellas. I help as a developer on the web side.</p>
+      </div></li>
+    </ul>
+    <p class="mine measure"><strong>My part.</strong> First author of the published paper: I built the sampling framework, ran it and published the code. Co-author of the two submitted papers, which Judd Bradbury leads.</p>
+  </div>
+</section>
+
+<!-- ============================ papers ============================ -->
+<section class="block" id="papers" aria-labelledby="papers-h">
+  <div class="wrap">
+    <div class="stack measure">
+      <h2 id="papers-h">Papers</h2>
+      <p>Nine peer-reviewed papers since 2025. The first HiLAS paper was best paper runner-up at the IEEE PerCom PhD Forum 2026.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Show papers about">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="people" aria-pressed="false">Sensing people</button>
+      <button type="button" data-f="cars" aria-pressed="false">Cars and networks</button>
+      <button type="button" data-f="llm" aria-pressed="false">Language models</button>
+      <button type="button" data-f="games" aria-pressed="false">Games</button>
+    </div>
+    <p id="paper-count" class="vh" aria-live="polite"></p>
+    <div class="group">
+      <h3>First author</h3>
+      <ol class="papers">
+        <li data-topic="people cars">
+          <span class="yr">2026</span>
+          <div>
+            <h4><a href="https://doi.org/10.1109/PerComWorkshops68308.2026.11585218">Human-in-the-Loop Automotive Sensing for Human-Aware Software-Defined Vehicles</a></h4>
+            <p class="by"><b>P. Rathnayake</b>, supervised by E. Peltonen</p>
+            <p class="in">IEEE PerCom Workshops 2026, PhD Forum, pages 32–33. Best paper runner-up.</p>
+            <p class="gist">The idea behind HiLAS: cameras, wearables and vehicle data in one shared context that any app in the car can use.</p>
+            <div class="get"><a href="https://doi.org/10.1109/PerComWorkshops68308.2026.11585218">IEEE Xplore</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@inproceedings{rathnayake2026hilas,
+  author    = {Rathnayake, Prabhash},
+  title     = {Human-in-the-Loop Automotive Sensing for Human-Aware Software-Defined Vehicles},
+  booktitle = {2026 IEEE International Conference on Pervasive Computing and Communications Workshops and other Affiliated Events (PerCom Workshops)},
+  year      = {2026},
+  pages     = {32--33},
+  publisher = {IEEE},
+  doi       = {10.1109/PerComWorkshops68308.2026.11585218}
+}</pre></details></div>
+          </div>
+        </li>
+        <li data-topic="people cars">
+          <span class="yr">2026</span>
+          <div>
+            <h4><a href="https://doi.org/10.1007/978-3-032-28819-6_18">Multimodal Driver State Monitoring in a Simulated Environment: A Health-Oriented, Human-in-the-Loop Evaluation</a></h4>
+            <p class="by"><b>P. Rathnayake</b>, S. Gamage, A.-P. Törmänen, E. Peltonen</p>
+            <p class="in">NCDHWS 2026, Springer CCIS, pages 280–296</p>
+            <p class="gist">A simulator pilot. EEG caught quick mental changes, wearables showed slower fatigue and stress trends, and posture showed how drivers adapted.</p>
+            <div class="get"><a href="https://link.springer.com/content/pdf/10.1007/978-3-032-28819-6_18.pdf">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@incollection{rathnayake2026multimodal,
+  author    = {Rathnayake, Prabhash and Gamage, Sameera and T{\"o}rm{\"a}nen, Akke-Pekka and Peltonen, Ella},
+  title     = {Multimodal Driver State Monitoring in a Simulated Environment: A Health-Oriented, Human-in-the-Loop Evaluation},
+  booktitle = {Digital Health and Wireless Solutions: Integrating AI, LLMs and Multimodal Health Data for Next-Generation Decision Support},
+  series    = {Communications in Computer and Information Science},
+  year      = {2026},
+  pages     = {280--296},
+  publisher = {Springer},
+  doi       = {10.1007/978-3-032-28819-6_18}
+}</pre></details></div>
+          </div>
+        </li>
+        <li data-topic="llm">
+          <span class="yr">2026</span>
+          <div>
+            <h4><a href="https://ceur-ws.org/Vol-4309/paper01.pdf">Measuring LLM Behaviour: A Context-Independent Sampling Framework for Questionnaire-Based Evaluation</a></h4>
+            <p class="by"><b>P. Rathnayake</b>, J. D. Bradbury, R. E. Guadagno, R. Ortega-Casellas, E. Peltonen</p>
+            <p class="in">TKTP 2026, CEUR Vol-4309</p>
+            <p class="gist">Ask every question in a separate request, so earlier answers can't colour later ones. Tested on 13 models.</p>
+            <div class="get"><a href="https://ceur-ws.org/Vol-4309/paper01.pdf">Free PDF</a><a href="https://github.com/Prabhash-Rathnayake/context-independent-llm-sampling">Code</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@inproceedings{rathnayake2026measuring,
+  author    = {Rathnayake, Prabhash and Bradbury, Judd D. and Guadagno, Rosanna E. and Ortega-Casellas, Rodrigo and Peltonen, Ella},
+  title     = {Measuring {LLM} Behaviour: A Context-Independent Sampling Framework for Questionnaire-Based Evaluation},
+  booktitle = {Proceedings of the Annual Doctoral Symposium of Computer Science 2026 (TKTP 2026)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {4309},
+  year      = {2026},
+  doi       = {10.83095/ceurws_04309_001}
+}</pre></details></div>
+          </div>
+        </li>
+        <li data-topic="llm">
+          <span class="yr">2025</span>
+          <div>
+            <h4><a href="https://ceur-ws.org/Vol-4181/paper06.pdf">Resilient strategies for reducing decision-making uncertainty in generative AI and LLM integration</a></h4>
+            <p class="by"><b>P. Rathnayake</b>, S. Bandaranayake, S. Pohjolainen, P. Keikhosrokiani, R. Guadagno, P. Karppinen, J. Mattila</p>
+            <p class="in">TKTP 2025, CEUR Vol-4181</p>
+            <p class="gist">How organisations can bring in generative AI without losing their footing on decisions.</p>
+            <div class="get"><a href="https://ceur-ws.org/Vol-4181/paper06.pdf">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@inproceedings{rathnayake2025resilient,
+  author    = {Rathnayake, Prabhash and Bandaranayake, Sameera and Pohjolainen, Sami and Keikhosrokiani, Pantea and Guadagno, Rosanna E. and Karppinen, Pasi and Mattila, Juho},
+  title     = {Resilient strategies for reducing decision-making uncertainty in generative {AI} and {LLM} integration},
+  booktitle = {Proceedings of the Annual Doctoral Symposium of Computer Science 2025 (TKTP 2025)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {4181},
+  year      = {2025},
+  url       = {https://ceur-ws.org/Vol-4181/paper06.pdf}
+}</pre></details></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+    <div class="group">
+      <h3>Co-author</h3>
+      <ol class="papers">
+        <li data-topic="cars">
+          <span class="yr">2027</span>
+          <div>
+            <h4><a href="https://doi.org/10.1016/j.jss.2026.113086">Software-defined vehicle ecosystems in transformation</a></h4>
+            <p class="by">H. Hietala, N. Tripathi, <b>P. Rathnayake</b>, Y. Xu, T. Päivärinta, E. Peltonen</p>
+            <p class="in">Journal of Systems and Software 244, 113086</p>
+            <p class="gist">A systematic review of how the industry around software-defined cars is changing.</p>
+            <div class="get"><a href="https://arxiv.org/pdf/2604.16319">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@article{hietala2027software,
+  author  = {Hietala, Heidi and Tripathi, Nirnaya and Rathnayake, Prabhash and Xu, Yueqiang and P{\"a}iv{\"a}rinta, Tero and Peltonen, Ella},
+  title   = {Software-defined vehicle ecosystems in transformation},
+  journal = {Journal of Systems and Software},
+  volume  = {244},
+  pages   = {113086},
+  year    = {2027},
+  doi     = {10.1016/j.jss.2026.113086}
+}</pre></details></div>
+          </div>
+        </li>
+        <li data-topic="cars people">
+          <span class="yr">2026</span>
+          <div>
+            <h4><a href="https://doi.org/10.1109/ICSA-C68850.2026.00101">Towards Collecting Large-Scale Vehicular Sensor Data for Open Access</a></h4>
+            <p class="by">B. Kämä, O. Timonen, N. Stafford, J. Lotvonen, O. Kalliokoski, A. Kanerva, <b>P. Rathnayake</b>, S. Gamage, A. Vuorinen, S. Ariram, E. Gilman, E. Peltonen</p>
+            <p class="in">IEEE ICSA-C 2026, pages 564–567</p>
+            <p class="gist">How to collect driving data at scale and share it openly.</p>
+            <div class="get"><a href="https://doi.org/10.1109/ICSA-C68850.2026.00101">IEEE Xplore</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@inproceedings{kama2026towards,
+  author    = {K{\"a}m{\"a}, Benjamin and Timonen, Olli and Stafford, Nicklas and Lotvonen, Jere and Kalliokoski, Otto and Kanerva, Aleksi and Rathnayake, Prabhash and Gamage, Sameera and Vuorinen, Aleksi and Ariram, Siva and Gilman, Ekaterina and Peltonen, Ella},
+  title     = {Towards Collecting Large-Scale Vehicular Sensor Data for Open Access},
+  booktitle = {2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)},
+  year      = {2026},
+  pages     = {564--567},
+  publisher = {IEEE},
+  doi       = {10.1109/ICSA-C68850.2026.00101}
+}</pre></details></div>
+          </div>
+        </li>
+        <li data-topic="llm games">
+          <span class="yr">2026</span>
+          <div>
+            <h4><a href="https://ceur-ws.org/Vol-4309/paper16.pdf">Powering the Future of Games: A Scoping Review of Generative AI's Role in Game Development Life Cycle (2020–2024)</a></h4>
+            <p class="by">A. Korsah, J. Mattila, S. Bandaranayake, <b>P. Rathnayake</b>, P. Karppinen, I. Paajala</p>
+            <p class="in">TKTP 2026, CEUR Vol-4309</p>
+            <p class="gist">Where generative AI is used in making games, from first idea to release.</p>
+            <div class="get"><a href="https://ceur-ws.org/Vol-4309/paper16.pdf">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@inproceedings{korsah2026powering,
+  author    = {Korsah, Anthony and Mattila, Juho and Bandaranayake, Sameera and Rathnayake, Prabhash and Karppinen, Pasi and Paajala, Iikka},
+  title     = {Powering the Future of Games: A Scoping Review of Generative {AI}'s Role in Game Development Life Cycle (2020--2024)},
+  booktitle = {Proceedings of the Annual Doctoral Symposium of Computer Science 2026 (TKTP 2026)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {4309},
+  year      = {2026},
+  doi       = {10.83095/ceurws_04309_016}
+}</pre></details></div>
+          </div>
+        </li>
+        <li data-topic="cars">
+          <span class="yr">2025</span>
+          <div>
+            <h4><a href="https://doi.org/10.1145/3721888.3722094">Vehicle-to-Everything Services in 3GPP 5G Networks: An Empirical Analysis</a></h4>
+            <p class="by">V. Basnayake, <b>P. Rathnayake</b>, E. Peltonen</p>
+            <p class="in">EdgeSys 2025, pages 25–30</p>
+            <p class="gist">Measuring how well today's 5G supports cars that share data.</p>
+            <div class="get"><a href="https://dl.acm.org/doi/pdf/10.1145/3721888.3722094">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@inproceedings{basnayake2025vehicle,
+  author    = {Basnayake, Vishaka and Rathnayake, Prabhash and Peltonen, Ella},
+  title     = {Vehicle-to-Everything Services in {3GPP} {5G} Networks: An Empirical Analysis},
+  booktitle = {Proceedings of the 8th International Workshop on Edge Systems, Analytics and Networking (EdgeSys '25)},
+  year      = {2025},
+  pages     = {25--30},
+  publisher = {ACM},
+  doi       = {10.1145/3721888.3722094}
+}</pre></details></div>
+          </div>
+        </li>
+        <li data-topic="games people">
+          <span class="yr">2025</span>
+          <div>
+            <h4><a href="https://ceur-ws.org/Vol-4012/paper9.pdf">Key Dimensions in IoT-Enabled Serious AR Games for Awareness of Indoor Air Quality and Healthy Behavior Reinforcement: An Exploratory Case Study</a></h4>
+            <p class="by">J. Mattila, S. Bandaranayake, <b>P. Rathnayake</b>, P. Karppinen</p>
+            <p class="in">GamiFIN 2025, CEUR Vol-4012, pages 135–148</p>
+            <p class="gist">Augmented-reality games that use air sensors to teach healthier habits indoors.</p>
+            <div class="get"><a href="https://ceur-ws.org/Vol-4012/paper9.pdf">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@inproceedings{mattila2025key,
+  author    = {Mattila, Juho and Bandaranayake, Sameera and Rathnayake, Prabhash and Karppinen, Pasi},
+  title     = {Key Dimensions in {IoT}-Enabled Serious {AR} Games for Awareness of Indoor Air Quality and Healthy Behavior Reinforcement: An Exploratory Case Study},
+  booktitle = {Proceedings of the 9th International GamiFIN Conference (GamiFIN 2025)},
+  series    = {CEUR Workshop Proceedings},
+  volume    = {4012},
+  year      = {2025},
+  pages     = {135--148},
+  url       = {https://ceur-ws.org/Vol-4012/paper9.pdf}
+}</pre></details></div>
+          </div>
+        </li>
+      </ol>
+    </div>
+    <p class="soft" style="border-top:1px solid var(--line);padding-top:16px">My MSc thesis (University of Oulu, 2024) was a case study of what stops organisations from adopting large language models.</p>
+
+    <div class="sub">
+      <h3>Submitted and in preparation</h3>
+      <ul class="prep">
+        <li class="lead-paper">
+          <h4>What 37 drivers' bodies say on a real road</h4>
+          <p>First author, prepared for IMWUT, the ACM journal on interactive, mobile, wearable and ubiquitous technologies. More than 19 hours of driving on a 22 km route through Oulu, with a watch, ear-EEG, a cabin camera and vehicle data. Which signals say something reliable about a driver the model has never met? How much does a personal baseline help? The drive replay on this page comes from this study.</p>
+        </li>
+        <li><h4>The in-car system</h4><p>How the sensors, the shared context and the agent fit together, and how fast each step has to be. First author.</p></li>
+        <li><h4>Which jobs should an AI agent hold?</h4><p>What to hand to a language model in a moving car, and what to keep in ordinary code.</p></li>
+        <li><h4>Human state as a software interface</h4><p>Two papers with Ella Peltonen: a clear contract for sharing human state between apps, and drivers' reactions as a sensor for the road itself.</p></li>
+        <li><h4>Trust in route advice</h4><p>A study with the TrustRoute team on when people follow what a navigation app tells them.</p></li>
+        <li><h4>The identity and personality of language models</h4><p>Two papers, both submitted. Led by Judd Bradbury, with Rosanna Guadagno. <a href="#agents">More about this work</a>.</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ products ============================ -->
+<section class="block" id="products" aria-labelledby="products-h">
+  <div class="wrap">
+    <div class="stack measure">
+      <h2 id="products-h">Two commercial products, programmed end to end by me</h2>
+      <p class="lead">I'm the sole programmer of both, from the data and the security to the interface, the tests and the hosting. This is what they do. How they do it stays with us.</p>
+    </div>
+
+    <article class="product">
+      <figure>
+        <a href="https://nordforecast.si"><img class="full" src="assets/img/nordforecast-terminal.webp" width="2000" height="1250" loading="lazy" alt="NordForecast in its advanced view: a price chart with the forecast range for the coming hours, a market list on the left, and the reasons behind the forecast on the right."></a>
+        <figcaption>The advanced view. There is a simple one for people who only need the answer.</figcaption>
+      </figure>
+      <div class="stack">
+        <h3>NordForecast</h3>
+        <p>Companies that buy and sell electricity commit to a plan in advance. When the real amount is different, the gap is settled at the imbalance price, and that price can jump within minutes. NordForecast shows where it is likely to go over the next ten hours.</p>
+        <ul class="bullets">
+          <li>A low, an expected and a high price for every step ahead.</li>
+          <li>The chance of a costly move above or below the day-ahead price, with a plain risk signal.</li>
+          <li>The reasons behind each forecast, in words a trader can check.</li>
+          <li>A public track record that scores every forecast against simple benchmarks, on good days and bad ones.</li>
+          <li>English, Finnish and Swedish. Finland and Norway now, Sweden and Estonia in preview.</li>
+        </ul>
+        <p>It began at a hackathon in November 2026 and is now a preview release, open for pilots.</p>
+        <p class="mine"><strong>My part.</strong> Sole programmer.</p>
+        <p><a class="button" href="https://nordforecast.si">Visit nordforecast.si</a></p>
+      </div>
+    </article>
+
+    <article class="product flip">
+      <figure>
+        <a href="https://custodiawhistle.fi"><img class="full" src="assets/img/custodia-home.webp" width="1600" height="1000" loading="lazy" alt="The Custodia home page: “Speak up. Stay anonymous.” with a search box for finding your company and filing a report."></a>
+        <figcaption>Reporting starts with finding your company. No name, no account.</figcaption>
+      </figure>
+      <div class="stack">
+        <h3>Custodia Whistle</h3>
+        <p>In the EU, companies with 50 or more employees must give people a safe way to report wrongdoing. Custodia is that channel. You file a report without giving your name, get a private code, and use the code to read replies and answer questions.</p>
+        <ul class="bullets">
+          <li>Reports, messages and attachments are encrypted before they are stored.</li>
+          <li>The person reporting and the case handler can keep talking, and the reporter stays anonymous.</li>
+          <li>The deadlines set by law are tracked, with reminders.</li>
+          <li>AI suggests a priority and a summary. A person decides.</li>
+          <li>English, Finnish and Swedish, access by role, hosted in the EU.</li>
+        </ul>
+        <p class="mine"><strong>My part.</strong> Sole programmer.</p>
+        <p><a class="button" href="https://custodiawhistle.fi">Visit custodiawhistle.fi</a></p>
+      </div>
+    </article>
+
+    <div class="sub">
+      <div class="split wide-r">
+        <div class="stack">
+          <h3>TrustRoute: a navigation app that explains itself</h3>
+          <p>TrustRoute compares up to eight routes from several engines and scores each one for safety, using live road weather from the Finnish Meteorological Institute and Digitraffic. You can ask Aria, the assistant, why one route is better. The voice has five settings, from silent to a chatty friend.</p>
+          <p>It is also the phone side of HiLAS, where it receives the driver's state from the car.</p>
+          <p class="mine"><strong>My part.</strong> I wrote the app. The study of how far people trust its advice is team work.</p>
+        </div>
+        <div class="phones">
+          <img src="assets/img/trustroute-advisor.webp" width="540" height="1200" loading="lazy" alt="TrustRoute compares routes and gives each a safety score out of 100.">
+          <img src="assets/img/trustroute-aria.webp" width="540" height="1200" loading="lazy" alt="Aria, the assistant, says which of eight routes it recommends and invites questions.">
+          <img src="assets/img/trustroute-navigation.webp" width="540" height="1200" loading="lazy" alt="Turn-by-turn navigation on a map in Oulu.">
+          <img src="assets/img/trustroute-voice.webp" width="540" height="1200" loading="lazy" alt="A slider sets how much the voice guidance talks, from off to a friend.">
+        </div>
+      </div>
+    </div>
+
+    <ul class="also">
+      <li class="stack">
+        <h3>SPTechlabs and iHealth</h3>
+        <p>SPTechlabs is the company I co-founded, and I built its website. Our project iHealth helps find diabetic eye disease from photographs of the retina, before sight is lost.</p>
+        <p><strong>My part.</strong> Co-founder and solution architect of iHealth, and the one who pitches it. Sameera Gamage leads the AI engineering.</p>
+        <p><a href="https://sptechlabs.si">sptechlabs.si</a></p>
+        <a href="https://sptechlabs.si" tabindex="-1" aria-hidden="true"><img class="full" src="assets/img/sptechlabs.webp" width="1200" height="750" loading="lazy" alt=""></a>
+      </li>
+      <li class="stack">
+        <h3>Ceyora Gems</h3>
+        <p>A website for a Sri Lankan house of gemstones and jewellery. The stones do the talking, and an enquiry is one tap away.</p>
+        <p><strong>My part.</strong> Design and build.</p>
+        <p><a href="https://ceyoragems.com">ceyoragems.com</a></p>
+        <a href="https://ceyoragems.com" tabindex="-1" aria-hidden="true"><img class="full" src="assets/img/ceyora-gems.webp" width="1200" height="750" loading="lazy" alt=""></a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ awards ============================ -->
+<section class="block" id="awards" aria-labelledby="awards-h">
+  <div class="wrap">
+    <h2 id="awards-h">Prizes, and one pitch from a hole in the ice</h2>
+  </div>
+  <div class="stage">
+    <div class="wrap">
+      <div class="pane">
+        <div class="frame">
+          <a class="yt" href="https://www.youtube.com/watch?v=o6_ZSwgtGaI" data-id="o6_ZSwgtGaI" data-title="iHealth at Polar Bear Pitching 2026">
+            <img src="assets/img/polar-bear-pitching.webp" width="1280" height="720" loading="lazy" alt="Prabhash Rathnayake pitching from a hole in the ice at Polar Bear Pitching 2026, wearing a red hat. A box on the screen shows a heart and the number 154.">
+            <span>Play the pitch</span>
+          </a>
+        </div>
+        <div>
+          <h3>Polar Bear Pitching, Oulu 2026</h3>
+          <p>You pitch from a hole in the ice, for as long as you can take it. I pitched iHealth.</p>
+          <p>The number beside the heart is my live pulse. It stayed around 150. For that person, in that moment, quite normal.</p>
+          <p>5 min 39 s. Plays from YouTube when you press it.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="wins" style="margin-top:clamp(34px,4vw,56px)">
+      <ol>
+        <li><time>2026</time><div><b>First place, Arktinen Hehku pitching competition</b><span>Salla. €500 and a ticket to Arctic15.</span></div></li>
+        <li><time>2026</time><div><b>Best paper runner-up, IEEE PerCom PhD Forum</b><span>For the HiLAS paper.</span></div></li>
+        <li><time>2025</time><div><b>First place, Slush Oulu community side event</b><span>€1,000 for iHealth.</span></div></li>
+        <li><time>2024</time><div><b>First place, Kickstart business idea competition</b><span>University of Oulu.</span></div></li>
+        <li><time>2024</time><div><b>Health and Wellness Technology award</b><span>From Oyster Incubator in the Kickstart finals, for an AI baby-monitoring app.</span></div></li>
+        <li><time>2024</time><div><b>Second place, Hack4Health Oulu</b><span>An app that predicts asthma triggers.</span></div></li>
+        <li><time>2022</time><div><b>Innovative Value Creator</b><span>HCL Technologies.</span></div></li>
+      </ol>
+      <div class="shots">
+        <figure><img src="assets/img/slush-oulu-pitch.webp" width="1200" height="800" loading="lazy" alt="On stage during the winning pitch at the Slush Oulu side event."><figcaption>The winning pitch at the Slush Oulu side event, 2025</figcaption></figure>
+        <figure><img src="assets/img/slush-oulu-first-prize.webp" width="1200" height="800" loading="lazy" alt="Receiving the €1,000 first prize cheque on stage."><figcaption>First prize, Slush Oulu</figcaption></figure>
+        <figure><img src="assets/img/hehku-first-prize.webp" width="1200" height="877" loading="lazy" alt="Four people holding the Hehku first place board: €500 and a ticket to Arctic15."><figcaption>First place, Arktinen Hehku</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ experience ============================ -->
+<section class="block" id="experience" aria-labelledby="exp-h">
+  <div class="wrap">
+    <h2 id="exp-h">From elephant fences to 5G to human sensing</h2>
+    <div class="split" style="margin-top:28px">
+      <div>
+        <ul class="jobs">
+          <li><span class="when">2025–now</span><div><b>PhD researcher, University of Oulu</b><p>M3S research unit, Finland. Human-aware software-defined vehicles, supervised by Ella Peltonen.</p></div></li>
+          <li><span class="when">2024</span><div><b>Research project worker, University of Oulu</b><p>6G Visible project. Measured mobile networks for autonomous driving around Oulu, and built datasets from the results.</p></div></li>
+          <li><span class="when">2021–2023</span><div><b>Specialist, infrastructure and cloud, HCL Technologies</b><p>Level 2 team leader for Procter &amp; Gamble. Built KPI dashboards and health reports, ran the ServiceNow integration and trained the team.</p></div></li>
+          <li><span class="when">2018–2021</span><div><b>Radio network engineer, ZTE, Sri Lanka</b><p>Frequency planning and 2G, 3G and 4G performance for Hutch's national network. Coordinated its most urgent incidents for over a year, then moved to the Mobitel project.</p></div></li>
+          <li><span class="when">2016–2018</span><div><b>Research assistant, Arthur C. Clarke Institute, Sri Lanka</b><p>Electronics and embedded code: a patented method for recording true RMS voltage, a fence that keeps elephants and villages safely apart, irrigation control, and a PC oscilloscope for rural schools.</p></div></li>
+          <li><span class="when">2015–2018</span><div><b>Internships</b><p>Dish TV Lanka, Sri Lanka Mobitel and Fentons.</p></div></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Education</h3>
+        <ul class="jobs" style="margin-top:14px">
+          <li><span class="when">2025–2029</span><div><b>PhD, Computer Science</b><p>University of Oulu</p></div></li>
+          <li><span class="when">2023–2024</span><div><b>MSc, Information Processing Science</b><p>Business Analytics, University of Oulu. Grade average 4.4 of 5.</p></div></li>
+          <li><span class="when">2018–2020</span><div><b>BSc (Hons), Computer Networks</b><p>University of Wolverhampton</p></div></li>
+          <li><span class="when">2014–2018</span><div><b>National Diploma in Engineering Sciences</b><p>Electronics and telecommunications, IET Sri Lanka</p></div></li>
+          <li><span class="when">2016–2018</span><div><b>Professional Diploma in Software Engineering</b><p>Scottish Qualifications Authority</p></div></li>
+        </ul>
+        <h3 style="margin-top:44px">What I work with</h3>
+        <dl class="skills" style="margin-top:14px">
+          <div><dt>Sensing</dt><dd>Smartwatches, ear-EEG, cabin and road cameras, camera pulse (rPPG), CAN bus, synchronisation, personal baselines</dd></div>
+          <div><dt>Models</dt><dd>PyTorch, pose, face and tracking models, tests on unseen people, language-model agents</dd></div>
+          <div><dt>On the device</dt><dd>ROS 2, NVIDIA Jetson, COVESA VSS, Eclipse KUKSA, embedded programming, circuit design</dd></div>
+          <div><dt>Languages</dt><dd>Python, JavaScript, Java (Oracle certified), C++, R, MATLAB, SQL</dd></div>
+          <div><dt>Data</dt><dd>Kafka, Airflow, Power BI, Tableau, SAS, Azure (AI-900)</dd></div>
+          <div><dt>Research</dt><dd>Study design, quantitative and qualitative methods, NVivo, SPSS</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <h2>If you are building sensors that should understand people, let's talk.</h2>
+    <a class="reach" href="https://www.linkedin.com/in/PrabhashRathnayake/">Connect on LinkedIn</a>
+    <p style="margin-top:14px">Based in Oulu, Finland. Open to research internships and collaborations.</p>
+    <ul>
+      <li><a href="https://scholar.google.com/citations?user=mxRXI8oAAAAJ">Google Scholar</a></li>
+      <li><a href="https://orcid.org/0009-0007-9894-1579">ORCID</a></li>
+      <li><a href="https://github.com/Prabhash-Rathnayake">GitHub</a></li>
+    </ul>
+    <p class="fine">This page sets no cookies and tracks nobody. The Polar Bear pitch loads from YouTube only when you press play. Number plates in the drive videos are blurred, and the recorded driver appears only as a stick figure. Set in Overpass.</p>
+  </div>
+</footer>
+</body>
+</html>
