@@ -376,6 +376,8 @@ td.n { font-variant-numeric: tabular-nums; }
 .won h3 { margin-top: 16px; }
 .won p { margin-top: 6px; color: var(--ink-2); }
 .won p b { color: var(--ink); }
+.won .flat { grid-column: 1 / -1; display: grid; grid-template-columns: subgrid; row-gap: 6px; border-top: 3px solid var(--ink); padding-top: 16px; }
+.won .flat h3, .won .flat p { margin-top: 0; }
 .shot img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; }
 
 /* ---------- about me ---------- */

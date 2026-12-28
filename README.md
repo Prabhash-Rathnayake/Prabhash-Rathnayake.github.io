@@ -20,7 +20,7 @@ I'm a PhD researcher at the University of Oulu, Finland. I work with smartwatche
 | [**AI agents**](https://prabhash-rathnayake.github.io/#agents) | When AI agents meet, do they behave like us? Cyberpsychology, the study of people online, with colleagues in Oulu and Dallas. |
 | [**Papers**](https://prabhash-rathnayake.github.io/#papers) | Nine peer-reviewed papers since 2025, four as first author, with links and citations. Best paper runner-up, IEEE PerCom PhD Forum 2026. |
 | [**Products**](https://prabhash-rathnayake.github.io/#products) | [NordForecast](https://nordforecast.si), machine learning that forecasts electricity imbalance prices, and [Custodia Whistle](https://custodiawhistle.fi), an anonymous reporting channel. Both programmed end to end by me. Also TrustRoute, iHealth (part of the OYSTER incubator) and [Ceyora Gems](https://ceyoragems.com), which I co-own. |
-| [**Awards**](https://prabhash-rathnayake.github.io/#awards) | The two winning pitches I delivered, at Slush Oulu 2025 and Arktinen Hehku 2026, and one from a hole in the ice. |
+| [**Awards**](https://prabhash-rathnayake.github.io/#awards) | The three winning pitches I delivered, at the Kickstart 2024 semifinal, Slush Oulu 2025 and Arktinen Hehku 2026, and one from a hole in the ice. |
 | [**About me**](https://prabhash-rathnayake.github.io/#experience) | Electronics, satellite TV, radio frequency planning, cloud, 5G, and now people. |
 
 ## Find me
