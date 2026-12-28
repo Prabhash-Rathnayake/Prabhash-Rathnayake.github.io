@@ -99,6 +99,7 @@ p { text-wrap: pretty; }
 .hero .say { margin-top: clamp(18px, 2vw, 28px); font-size: clamp(1.45rem, 1.05rem + 1.7vw, 2.35rem); line-height: 1.24; font-weight: 300; letter-spacing: -0.012em; max-width: 25em; text-wrap: balance; }
 .hero .who { margin-top: clamp(16px, 1.7vw, 24px); max-width: 58ch; color: var(--ink-2); }
 .hero .who + .who { margin-top: 0.8em; }
+.hero .who strong { color: var(--ink); font-weight: 700; }
 .hero .links { margin-top: clamp(18px, 2vw, 28px); display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; font-weight: 600; }
 .hero .links a:not(.button) { padding-top: 4px; }
 .hero img { width: 100%; margin-top: 8px; aspect-ratio: 5 / 6; object-fit: cover; object-position: 50% 18%; border-radius: 3px; }
@@ -183,14 +184,14 @@ figcaption { margin-top: 10px; font-size: 0.92rem; line-height: 1.5; color: var(
 /* two things side by side: the two HiLAS videos, the two winning pitches */
 .duo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(36px, 5vw, 52px) clamp(24px, 3vw, 44px); align-items: start; }
 .two { font-size: clamp(1.7rem, 1.3rem + 1.5vw, 2.4rem); }
-.twosay { margin: 8px 0 clamp(22px, 2.6vw, 34px); color: var(--deep-soft); }
+.twosay { margin: 8px 0 14px; color: var(--deep-soft); }
 .jump { display: none; }
 .vid h4 { display: flex; align-items: center; gap: 12px; font-size: clamp(1.14rem, 1.04rem + 0.4vw, 1.32rem); margin-bottom: 12px; }
 .vid h4 b { flex: none; display: grid; place-items: center; width: 1.7em; height: 1.7em; padding-top: 3px; border-radius: 3px; background: #fff; color: var(--ink); font-weight: 800; line-height: 1; }
 .vid video { width: 100%; aspect-ratio: 16 / 9; background: #0B1419; border-radius: 3px; }
 .vid p { margin-top: 14px; font-size: 0.98rem; line-height: 1.52; color: var(--deep-soft); }
 .vid p b { color: var(--deep-ink); }
-.extra { margin-top: clamp(28px, 3.4vw, 44px); border-color: var(--deep-line); }
+.extra { margin-bottom: clamp(24px, 2.8vw, 36px); border-block: 1px solid var(--deep-line); }
 .extra .vid { max-width: 720px; padding: 8px 0 6px; }
 .pane video { width: 100%; aspect-ratio: 16 / 9; background: #0B1419; border-radius: 3px; }
 .pane h3 { font-size: 1.22rem; }
@@ -284,7 +285,10 @@ td.n { font-variant-numeric: tabular-nums; }
 .bullets li::before { content: ""; position: absolute; left: 0; top: 0.62em; width: 8px; height: 2px; background: var(--ink); }
 .bullets li + li { margin-top: 0.5em; }
 
-.plan svg { width: 100%; height: auto; margin-top: 18px; }
+.fold { margin-top: clamp(40px, 5vw, 72px); border-block: 1px solid var(--line); }
+.fold > summary { padding-block: 18px 14px; }
+.fold > summary h3 { font-size: 1.22rem; }
+.plan svg { width: 100%; height: auto; margin-top: 0; }
 .plan ol { margin-top: 18px; counter-reset: s; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 28px; }
 .plan ol li { counter-increment: s; font-size: 0.98rem; line-height: 1.48; color: var(--ink-2); }
 .plan ol li b { display: block; color: var(--ink); }
@@ -342,6 +346,7 @@ td.n { font-variant-numeric: tabular-nums; }
 .prep { margin-top: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px var(--gap); }
 .prep li { border-top: 1px solid var(--line); padding-top: 14px; }
 .prep li.lead-paper { grid-column: 1 / -1; border-top: 3px solid var(--ink); }
+.prep .state { display: block; font-weight: 700; font-size: 0.92rem; line-height: 1.5; color: var(--ink-2); }
 .prep p { margin-top: 6px; color: var(--ink-2); font-size: 1rem; line-height: 1.52; max-width: 74ch; }
 
 /* ---------- products ---------- */
@@ -351,6 +356,7 @@ td.n { font-variant-numeric: tabular-nums; }
 .product.flip figure { order: 2; }
 .product .bullets { margin-top: 1em; }
 
+.more { font-size: clamp(1.7rem, 1.3rem + 1.5vw, 2.4rem); margin-bottom: clamp(24px, 3vw, 40px); }
 .phones { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .phones img { width: 100%; border-radius: 10px; }
 

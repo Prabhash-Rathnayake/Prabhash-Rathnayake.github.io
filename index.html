@@ -30,7 +30,7 @@
   "image": "https://prabhash-rathnayake.github.io/assets/img/prabhash-rathnayake.webp",
   "jobTitle": "PhD researcher",
   "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Oulu", "url": "https://www.oulu.fi/en" },
-  "knowsAbout": ["Multimodal sensing", "Wearable sensing", "Physiological signals", "Driver monitoring", "Edge AI", "Human-aware software-defined vehicles", "Cyberpsychology", "AI agents"],
+  "knowsAbout": ["Multimodal sensing", "Wearable sensing", "Physiological signals", "Driver monitoring", "Edge AI", "Machine learning", "Human-aware software-defined vehicles", "Cyberpsychology", "AI agents"],
   "sameAs": [
     "https://scholar.google.com/citations?user=mxRXI8oAAAAJ",
     "https://orcid.org/0009-0007-9894-1579",
@@ -70,8 +70,9 @@
     <div>
       <h1 id="hello">Prabhash Rathnayake</h1>
       <p class="say">I build systems that sense people, and work out what a signal means for that person, in that moment.</p>
-      <p class="who">I'm a PhD researcher at the University of Oulu, Finland. I work with smartwatches, earbuds that pick up brain activity (ear-EEG), cameras and vehicle data. I build the sensing pipeline, train the models, test them on people they have never seen, and get the result running on a real device. I'm also the sole programmer of two commercial products.</p>
-      <p class="who">Before the PhD I designed electronics, worked in satellite TV, planned the radio frequencies of a national mobile network and looked after cloud systems. <a href="#experience">More about me</a></p>
+      <p class="who">I'm a PhD researcher at the University of Oulu, Finland. I work with smartwatches, earbuds that pick up brain activity (ear-EEG), cameras and cars. I build the whole chain: the sensing, the AI models that learn from it, the tests on people those models have never met, and the software that runs on a real device. I'm also the sole programmer of two commercial products, one of them a machine-learning forecast of electricity prices.</p>
+      <p class="who">Before the PhD: electronics, satellite TV, radio planning for a national mobile network, and cloud systems. <a href="#experience">More about me</a></p>
+      <p class="who"><strong>Open to research internships.</strong> Next I want to build models that learn from many sensors at once, and still work well when a person wears only one.</p>
       <p class="links">
         <a class="button" href="https://www.linkedin.com/in/PrabhashRathnayake/">Connect on LinkedIn</a>
         <a href="https://scholar.google.com/citations?user=mxRXI8oAAAAJ">Google Scholar</a>
@@ -87,17 +88,17 @@
   <div class="wrap">
     <div>
       <h2 id="range-h">Is a heart rate of <span id="r-bpm">88</span> normal?</h2>
-      <p class="soft">Heart rate is how many times your heart beats in a minute. Whether a number is normal depends on who you are, and on what is happening around you. Working that out is the core of my research. Pick a comparison, or drag the marker.</p>
+      <p class="soft">Heart rate is how many times your heart beats in a minute. Whether a number is normal depends on who you are, and on what is happening around you. Working that out is the core of my research. Pick another comparison to see the answer change, or drag the marker.</p>
       <div class="compare" role="group" aria-label="Compare the reading with">
-        <button type="button" aria-pressed="true">Everyone</button>
+        <button type="button" aria-pressed="false">Everyone</button>
         <button type="button" aria-pressed="false">This person</button>
-        <button type="button" aria-pressed="false">This person, at a busy junction in the rain</button>
+        <button type="button" aria-pressed="true">This person, at a busy junction in the rain</button>
       </div>
     </div>
     <div>
-      <div class="strip" data-mode="0">
+      <div class="strip" data-mode="2">
         <div class="scale">
-          <div class="band" style="left:22.22%;width:44.45%"><b>Adults at rest: 60 to 100</b></div>
+          <div class="band" style="left:35.56%;width:24.44%"><b>This person, here: 72 to 94</b></div>
           <div class="stem" style="left:53.33%"></div>
           <div class="axis"></div>
           <div class="tick" style="left:0"><span>40</span></div>
@@ -110,9 +111,9 @@
         <input id="r-in" type="range" min="40" max="130" step="1" value="88">
       </div>
       <dl class="spr" aria-live="polite">
-        <div class="s"><dt>Situation</dt><dd id="r-s">Ignored.</dd></div>
-        <div class="p"><dt>Person</dt><dd id="r-p">Ignored. This range is for every adult.</dd></div>
-        <div class="r"><dt>Response</dt><dd id="r-r">Normal. Nothing to report.</dd></div>
+        <div class="s"><dt>Situation</dt><dd id="r-s">A busy junction in heavy rain.</dd></div>
+        <div class="p"><dt>Person</dt><dd id="r-p">In moments like this, usually between 72 and 94.</dd></div>
+        <div class="r"><dt>Response</dt><dd id="r-r">Normal for this person, here. Stay quiet.</dd></div>
       </dl>
       <p class="soft small" style="margin-top:14px">The personal ranges here are made up, to show the idea. Situation, person, response: the projects below all work through the same three steps.</p>
     </div>
@@ -122,10 +123,10 @@
 <section class="glance" aria-label="At a glance">
   <div class="wrap">
     <ul>
-      <li><strong><a href="#hilas">HiLAS</a></strong>A real car that reads its driver through cameras, a smartwatch and earbuds. Two videos: a four-minute film and a five-minute real drive.</li>
-      <li><strong><a href="#museum">CaveTrack</a></strong>A planned study with a museum in Oulu: what holds a visitor's attention? Cameras watch the room, so nobody wears a device. Three-minute film.</li>
-      <li><strong><a href="#papers">Nine papers</a></strong>On driver sensing, vehicle software, language models and 5G. Best paper runner-up, IEEE PerCom PhD Forum 2026.</li>
-      <li><strong><a href="#products">Two products</a></strong>NordForecast, for electricity prices, and Custodia, for safe whistleblowing. I programmed both, end to end.</li>
+      <li><strong><a href="#hilas">HiLAS</a></strong>A real car that works out when its driver needs help, and when to stay quiet. Two videos: a four-minute film and a five-minute real drive.</li>
+      <li><strong><a href="#museum">CaveTrack</a></strong>A planned study with a museum in Oulu: what holds a visitor's attention? Cameras watch the room, only with visitors' consent, and nobody wears a device. Three-minute film.</li>
+      <li><strong><a href="#papers">Nine papers</a></strong>On driver sensing, vehicle software, language models and 5G. Four as first author. Best paper runner-up, IEEE PerCom PhD Forum 2026.</li>
+      <li><strong><a href="#products">Two products</a></strong>NordForecast, machine learning that forecasts electricity prices, and Custodia, for safe whistleblowing. I programmed both, end to end.</li>
     </ul>
   </div>
 </section>
@@ -136,7 +137,9 @@
     <div class="split wide-l">
       <div class="stack">
         <h2 id="hilas-h">Cars read the road. HiLAS reads the driver.</h2>
-        <p class="lead">HiLAS (Human-in-the-Loop Automotive Sensing) is my PhD project. A test car carries a road camera, a cabin camera, a smartwatch and earbuds that pick up brain activity (ear-EEG). Software on board puts them on one clock with the car's own data, learns what is normal for this driver in this kind of place, and decides whether anything is worth saying.</p>
+        <p class="lead">A good co-driver knows when to speak and when to stay quiet. HiLAS (Human-in-the-Loop Automotive Sensing), my PhD project, is about teaching a car the same.</p>
+        <p>A test car carries a road camera, a cabin camera, a smartwatch and earbuds that pick up brain activity (ear-EEG). Software on board lines all of this up in time with the car's own data, learns what is normal for this driver in this kind of place, and decides whether anything is worth saying.</p>
+        <p>In our study, 37 people drove a 22 km route through Oulu. Each drive took about half an hour, more than 19 hours in all.</p>
       </div>
       <dl class="spr">
         <div class="s"><dt>Situation</dt><dd>The road camera, the map, the weather and the car's own data.</dd></div>
@@ -150,6 +153,15 @@
     <div class="wrap">
       <h3 class="two">Two videos to watch</h3>
       <p class="twosay">The film explains HiLAS in four minutes. The drive shows it at work for five, on real streets. <span class="jump"><a href="#film">1. The film</a> <a href="#drive">2. The drive</a></span></p>
+      <details class="extra">
+        <summary>Only have 30 seconds? Watch the short teaser</summary>
+        <div class="vid">
+          <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-teaser.webp" aria-label="Thirty-second HiLAS teaser, narrated, with captions on screen">
+            <source src="assets/video/hilas-teaser.mp4" type="video/mp4">
+            <a href="assets/video/hilas-teaser.mp4">Download the teaser</a>
+          </video>
+        </div>
+      </details>
       <div class="duo">
         <article class="vid" id="film">
           <h4><b>1</b>The film: what HiLAS is</h4>
@@ -174,22 +186,13 @@
           </video>
           <p><b>5 minutes, no sound, best in full screen.</b> A real drive in the rain, replayed with everything the system knew, second by second. The three models that predict the next move had never seen this driver.</p>
           <div class="chapters">
-            <button type="button" data-t="19"><time>0:19</time><span>Red light ahead. The two models that see the road say 99%: the car will stop. The one that sees only the driver says 28%.</span></button>
-            <button type="button" data-t="33"><time>0:33</time><span>The car stops, and a card checks the call.</span></button>
-            <button type="button" data-t="169"><time>2:49</time><span>A right turn, called four seconds early.</span></button>
+            <button type="button" data-t="19"><time>0:19</time><span>Red light ahead. The two models that see the road are 99% sure the car will stop. The one that sees only the driver is not: 28%.</span></button>
+            <button type="button" data-t="33"><time>0:33</time><span>The car stops. A box on the screen checks the prediction.</span></button>
+            <button type="button" data-t="169"><time>2:49</time><span>A right turn, predicted four seconds early.</span></button>
             <button type="button" data-t="275"><time>4:35</time><span>A left turn the models missed.</span></button>
           </div>
         </article>
       </div>
-      <details class="extra">
-        <summary>Only have 30 seconds? Watch the short teaser</summary>
-        <div class="vid">
-          <video controls playsinline preload="none" width="1920" height="1080" poster="assets/img/poster-teaser.webp" aria-label="Thirty-second HiLAS teaser, narrated, with captions on screen">
-            <source src="assets/video/hilas-teaser.mp4" type="video/mp4">
-            <a href="assets/video/hilas-teaser.mp4">Download the teaser</a>
-          </video>
-        </div>
-      </details>
     </div>
   </div>
 
@@ -197,7 +200,7 @@
     <div class="split">
       <div class="stack">
         <h3>Reading the replay screen</h3>
-        <p class="soft">One moment from the drive, 8 minutes and 31 seconds in. Pick a number to see what it shows.</p>
+        <p class="soft">One moment from the full 32-minute drive. Pick a number to see what it shows, or <a href="assets/img/hilas-screen-explained.webp">open the picture in full size</a>.</p>
       </div>
     </div>
     <div class="screen" style="margin-top:22px">
@@ -211,11 +214,11 @@
     </div>
     <div class="key">
       <button type="button"><b>1</b><b>Road context</b><span>Street type, speed limit, crossings and past injury accidents at this exact spot, plus the weather.</span></button>
-      <button type="button"><b>2</b><b>Speed and distance</b><span>The limit, the car's speed, and the metres left to the next signal and crossing.</span></button>
+      <button type="button"><b>2</b><b>Speed and distance</b><span>The limit, the car's speed, and the metres left to the next traffic light and crossing.</span></button>
       <button type="button"><b>3</b><b>Three models</b><span>Will the car stop? Turn? Which way? Blue sees the road, orange sees the road and the driver, violet sees only the driver.</span></button>
-      <button type="button"><b>4</b><b>The driver now</b><span>Posture, where the head points, hands on the wheel, heart rate against a personal baseline, and ear-EEG.</span></button>
+      <button type="button"><b>4</b><b>The driver now</b><span>Posture, where the head points, hands on the wheel, heart rate against this driver's own normal, and brain activity at the ear.</span></button>
       <button type="button"><b>5</b><b>Nine signals, one person</b><span>Each dot is this driver, right now. The light band is what is expected of them here. A square shows if the sensor is working.</span></button>
-      <button type="button"><b>6</b><b>The check</b><span>After every call, a card says what really happened, right or wrong.</span></button>
+      <button type="button"><b>6</b><b>The check</b><span>After every prediction, a box says what really happened, right or wrong.</span></button>
     </div>
   </div>
 
@@ -224,34 +227,37 @@
     <ul class="parts">
       <li class="stack">
         <h4>Multi-agent replay</h4>
-        <p>A recorded drive becomes a place to ask questions. The road, the driver, the models and a team of AI agents play back together, so any decision can be checked afterwards. It taught us where agents help. They are good at explaining things to the driver. Timing and authority belong in ordinary code.</p>
+        <p>A recorded drive becomes a place to ask questions. The road, the driver, the models and a team of AI agents play back together, so any decision can be checked afterwards. The agents are language models, the kind of AI behind ChatGPT, each with its own job.</p>
+        <p>It taught us where they help: in talking with the driver. When to speak, and what the car may do, is left to fixed rules in ordinary code.</p>
       </li>
       <li class="stack">
         <h4>Three models, side by side</h4>
-        <p>One sees only the road, one sees the road and the driver, one sees only the driver. Side by side, they show what body signals really add. All three were trained on 35 other drivers and answer in about 4 milliseconds on a single CPU thread. In this replay the driver signals added no measurable gain, and the screen says so.</p>
+        <p>One sees only the road, one sees the road and the driver, one sees only the driver. All three guess the next stop or turn, so you can see what the driver's signals add.</p>
+        <p>For that question, the road was enough. In this replay the driver's signals added nothing we could measure, and the screen says so. They are there for a different question: does this driver need help right now? How well they answer it is what <a href="#unpublished">our next paper</a> looks at.</p>
+        <p class="soft">All three were trained on other drivers from the study, never on this one. They answer in about 4 milliseconds on a single CPU thread, so they need no graphics card.</p>
       </li>
       <li class="stack">
         <h4>Driver-state agent</h4>
-        <p>It turns every signal into six plain dimensions: visual attention, posture, manual control, physiological activation, motor activity and situational demand. From those it works out load, risk and its own confidence, then picks one of five levels.</p>
+        <p>It turns all the signals into six plain things: where you look, how you sit, what your hands do, how fast your heart beats, how much you move, and how demanding the road is. From those it works out how busy you are, how risky the moment is and how sure it is of itself. Then fixed rules pick one of five levels. Something has to last for a moment before the car reacts, so it doesn't nag. A language model puts the advice into words, but it never decides an alert.</p>
         <div class="ladder">
           <div class="steps" role="group" aria-label="The five response levels">
             <button type="button" style="--b:#EBD9E8;--t:#14232B;--h:58px" data-say="Monitor. The agent keeps watching and says nothing. This is the normal case."><small>L0</small>Monitor</button>
             <button type="button" style="--b:#D8B4D3;--t:#14232B;--h:78px" data-say="Adapt. Still silent. It holds back information that can wait and simplifies the display."><small>L1</small>Adapt</button>
             <button type="button" style="--b:#BF86B7;--t:#14232B;--h:98px" data-say="Advise. One calm sentence, worded by a language model: “Junction ahead, keep hands on the wheel.”"><small>L2</small>Advise</button>
             <button type="button" style="--b:#8A2F7F;--t:#FFFFFF;--h:118px" data-say="Alert. “Eyes on the road.” Decided by fixed rules, never by a language model, so it arrives in time."><small>L3</small>Alert</button>
-            <button type="button" style="--b:#5C1C54;--t:#FFFFFF;--h:138px" data-say="Break. It suggests stopping at the next safe place. The driver can ignore it, mute it or put it off."><small>L4</small>Break</button>
+            <button type="button" style="--b:#5C1C54;--t:#FFFFFF;--h:138px" data-say="Take a break. It suggests stopping at the next safe place. The driver can ignore it, mute it or put it off."><small>L4</small>Take a break</button>
           </div>
           <output aria-live="polite">Monitor. The agent keeps watching and says nothing. This is the normal case.</output>
         </div>
       </li>
       <li class="stack">
         <h4>Live adaptive assistant</h4>
-        <p>Once the agent has settled on a state, the TrustRoute phone app has it within 20 milliseconds. The driver chooses how much it talks: off, safety only, advice or talkative. In 32 minutes of driving, the agent spoke five times.</p>
+        <p>The result reaches <a href="#trustroute">TrustRoute</a>, my navigation app, within 20 milliseconds. The driver chooses how much the agent talks: off, safety only, advice or talkative. On the drive in the video, 32 minutes in full, it spoke five times. One of them: “Junction ahead, keep hands on the wheel.”</p>
         <div>
           <details>
             <summary>How the data moves through the car</summary>
             <div class="inside">
-              <p>Sensors publish through ROS 2 on an NVIDIA Jetson. Every reading joins a shared context ten times a second, together with its age and a flag that says whether it is still valid. The context goes out as 43 signals in the COVESA Vehicle Signal Specification, through Eclipse KUKSA. Any app in the car can then read driver state the same way it reads speed. The whole way, from a sensor to an app, takes about 53 milliseconds.</p>
+              <p>Sensors publish through ROS 2 on an NVIDIA Jetson, a small computer in the car. Every reading joins a shared context ten times a second, together with its age and a flag that says whether it is still valid. The context goes out as 43 signals in the COVESA Vehicle Signal Specification, an open standard for car data, through Eclipse KUKSA. Other software in the car can then read the driver's state the same way it reads speed. The whole way, from a sensor to an app, takes about 53 milliseconds.</p>
               <table>
                 <caption class="vh">Sensors in the test car</caption>
                 <thead><tr><th scope="col">Sensor</th><th scope="col">What it adds</th></tr></thead>
@@ -268,13 +274,13 @@
           <details>
             <summary>What the system does not claim</summary>
             <div class="inside">
-              <p>Gaze is a zone estimated from the head. It isn't eye tracking. The panels compare behaviour with what is expected of this driver at this place. They don't measure fatigue or diagnose stress. The ear-EEG scores come from the maker's own software.</p>
+              <p>Gaze is a zone estimated from the head. It isn't eye tracking. The panels compare behaviour with what is expected of this driver at this place. They don't measure fatigue or diagnose stress. The earbuds pick up overall brain activity. They can't read thoughts, and their scores come from the maker's own software.</p>
             </div>
           </details>
         </div>
       </li>
     </ul>
-    <p class="mine measure" style="margin-top:40px"><strong>My part.</strong> I wrote the software: on-board sensor fusion, the three models, the driver-state agent, the replay and the phone app. I ran the analysis and am first author on the papers. My supervisor is Ella Peltonen. The car, the data collection and several papers are shared work with the M3S research unit.</p>
+    <p class="mine measure" style="margin-top:40px"><strong>My part.</strong> I wrote the software: the on-board code that combines the sensors, the three models, the driver-state agent, the replay and the phone app. I ran the analysis and am first author of the HiLAS papers. My supervisor is Ella Peltonen. The car, the data collection and several other papers are shared work with the M3S research unit.</p>
   </div>
 </section>
 
@@ -285,12 +291,13 @@
       <div class="stack">
         <h2 id="museum-h">What holds a museum visitor's attention?</h2>
         <p class="lead">CaveTrack is a study we hope to run in Oulu, as a collaboration between <a href="https://www.museot.fi/en/museums/tiima">VISIO</a>, the room of moving pictures at the Tiima museum and science centre, and the University of Oulu. Cameras would follow people through the show and estimate how engaged they are, moment by moment. Nobody has to wear a device.</p>
-        <p>It is still a plan. Nothing has been recorded at VISIO. Everything measured below comes from public research data.</p>
+        <p>It is still a plan, and nothing has been recorded at VISIO. An ethics board has to approve it first, and only visitors who agree would take part. The measurements would be kept. The video would be deleted or blurred. Everything measured below comes from public research data.</p>
+        <p class="soft">The name comes from CAVE, the research word for a room with pictures on its walls and floor.</p>
       </div>
       <dl class="spr">
         <div class="s"><dt>Situation</dt><dd>What is on the walls and the floor, second by second.</dd></div>
         <div class="p"><dt>Person</dt><dd>Where you stand, where your head points, how much you move, your expression. Heart rate, if the picture allows it.</dd></div>
-        <div class="r"><dt>Response</dt><dd>Three scores: attention, arousal (calm or excited) and mood.</dd></div>
+        <div class="r"><dt>Response</dt><dd>Three scores: attention, mood, and energy (calm or excited), which researchers call arousal.</dd></div>
       </dl>
     </div>
   </div>
@@ -308,7 +315,7 @@
           <div class="chapters">
             <button type="button" data-t="16"><time>0:16</time><span>The room, and who is planning this</span></button>
             <button type="button" data-t="45"><time>0:45</time><span>Seven cameras, no device to wear</span></button>
-            <button type="button" data-t="63"><time>1:03</time><span>Attention, arousal and mood</span></button>
+            <button type="button" data-t="63"><time>1:03</time><span>Attention, energy and mood</span></button>
             <button type="button" data-t="95"><time>1:35</time><span>What already works</span></button>
             <button type="button" data-t="112"><time>1:52</time><span>Reading a heartbeat from video</span></button>
             <button type="button" data-t="158"><time>2:38</time><span>What comes next</span></button>
@@ -323,13 +330,13 @@
       <div class="stack">
         <h3>What works so far</h3>
         <ul class="bullets">
-          <li>Ten people in one room, seen by four cameras for 80 seconds. The software never mixed two of them up.</li>
+          <li>Ten people came and went in one room, up to seven at a time, seen by four cameras for 80 seconds. The software never mixed two of them up.</li>
           <li>It knew where people stood to within 3 centimetres, and which way their heads pointed to within 4 degrees, in a typical moment.</li>
-          <li>It runs on a laptop processor, with ready-made models and no extra training.</li>
+          <li>Ready-made models find the people. Joining the four cameras and measuring is my own code. All of it runs on a laptop processor.</li>
         </ul>
       </div>
       <div class="stack">
-        <p class="soft">Measured on one recording from the public CMU Panoptic dataset. A public room with moving light will be harder, which is why the plan starts with a small pilot.</p>
+        <p class="soft">Measured on one recording from the public CMU Panoptic dataset. A public room with moving light will be harder, which is why the plan starts with a small test.</p>
         <details>
           <summary>The exact numbers</summary>
           <div class="inside">
@@ -343,6 +350,7 @@
                 <tr><td>Head direction, median error</td><td class="n">3.5°</td></tr>
               </tbody>
             </table>
+            <p class="small soft">Keeping identities is below 100% because people were sometimes missed for a moment. No two were ever swapped.</p>
           </div>
         </details>
       </div>
@@ -352,23 +360,24 @@
       <div class="stack">
         <h3>Can a camera read your heart rate?</h3>
         <p>With every heartbeat your skin changes colour, by a fraction of one percent. You can't see it. A good camera can.</p>
-        <p>I tested how far that goes on an open dataset: people filmed by a webcam while they play a timed maths game, with a sensor on one finger to check against. In the three people I used, the heart beat 82 to 116 times a minute. A resting adult is usually between 60 and 100.</p>
+        <p>I ran a small test on an open dataset: three people filmed by a webcam while they play a maths game against the clock, with a sensor on one finger to check against. Under that pressure their hearts beat 82 to 116 times a minute. At rest, 60 to 100 is usual for an adult.</p>
         <p>A museum is harder:</p>
         <ul class="bullets">
           <li><b>Light.</b> The room is dim, and the show keeps changing its colour.</li>
           <li><b>Movement.</b> People walk, turn and talk.</li>
           <li><b>Distance.</b> A face far from the camera is only a few pixels wide.</li>
           <li><b>Compression.</b> Saving video the ordinary way throws tiny colour changes away.</li>
-          <li><b>Skin tone.</b> Published tests show lower accuracy on the darkest skin, so the pilot has to check that it works for everyone.</li>
+          <li><b>Skin tone.</b> Published tests show lower accuracy on the darkest skin, so the first test has to check that it works for everyone.</li>
         </ul>
-        <p><b>So the first goal is modest:</b> to follow how heart rate rises and falls during the show, for as many visitors as we can. That already says something. When people follow the same story, their hearts tend to speed up and slow down together.</p>
+        <p>On the group recording above, it did not work at all. The faces there are only about 58 pixels wide, and the video is compressed.</p>
+        <p><b>So the first goal is modest:</b> to follow how heart rate rises and falls during the show, for as many visitors as we can. That already says something. When people follow the same story, their hearts tend to speed up and slow down together, and less so when they are distracted.</p>
       </div>
       <div>
         <div class="hr" id="hr" data-true="97,100,100,100,95,88,88,88,88,102,102,102,102,87,86,86,86,87,101,103,104,105,105,104,82,82,83,84,86,96,100,103,105,107,107,106,104,99,94,92,91,91,91,91,92,94,95,95,94,92,91" data-clean="96,98,99,97,93,90,89,89,90,99,102,102,100,88,87,86,87,88,91,102,104,104,105,79,81,82,83,85,87,96,100,102,105,107,107,107,102,96,93,92,91,91,91,92,93,94,95,95,93,91,91" data-squeezed="97,130,130,63,81,82,82,84,86,89,90,90,90,89,86,85,84,84,107,107,105,67,70,72,74,77,81,83,83,97,100,103,105,107,107,107,94,94,93,91,91,90,91,92,93,95,96,97,99,103,104" data-small="52,50,50,50,51,53,56,58,77,78,78,99,98,95,92,92,45,54,54,72,71,62,62,74,74,71,69,68,68,68,69,86,85,85,57,59,62,63,64,68,56,56,56,64,65,89,92,93,93,92,70">
           <div class="picks" role="group" aria-label="Kind of video">
             <button type="button" data-k="clean" aria-pressed="true">Clean video</button>
             <button type="button" data-k="squeezed" aria-pressed="false">Compressed video</button>
-            <button type="button" data-k="small" aria-pressed="false">Compressed, small face</button>
+            <button type="button" data-k="small" aria-pressed="false">Compressed, face far away</button>
           </div>
           <div class="now">
             <p class="a"><span>Finger sensor</span><b id="hr-a">105</b></p>
@@ -396,7 +405,7 @@
                 <tr><td>Half size, face 60 pixels wide, compressed once</td><td class="n">36.6</td><td class="n">6%</td></tr>
               </tbody>
             </table>
-            <p class="small soft">Three people from the <a href="https://sites.google.com/view/ybenezeth/ubfcrppg">UBFC-rPPG dataset</a>, 131 windows of ten seconds, POS method, compared with the finger sensor. The averages are for all three people, and the chart shows one of them. It's a small test. On the ten-person recording above, heart rate could not be read at all, so I left it out of the results.</p>
+            <p class="small soft">Three people from the <a href="https://sites.google.com/view/ybenezeth/ubfcrppg">UBFC-rPPG dataset</a>, 131 windows of ten seconds, POS method, compared with the finger sensor. The averages are for all three people, and the chart shows one of them. It's a small test.</p>
           </div>
         </details>
         <details>
@@ -415,15 +424,16 @@
       </div>
     </div>
 
-    <div class="split sub plan">
+    <details class="fold">
+      <summary><h3>The plan for the room: seven cameras, four steps</h3></summary>
+    <div class="inside split plan">
       <div>
-        <h3>The plan for the room</h3>
-        <p style="margin-top:.55em">The heart-rate test set the rules: faces at least 100 pixels wide in the picture, and almost no compression. This is a draft for an assumed room of 16 by 9 metres. In simulation, at least two cameras see 91% of the floor.</p>
+        <p>The heart-rate test set the rules: faces at least 100 pixels wide in the picture, and almost no compression. This is a draft for an assumed room of 16 by 9 metres. In simulation, at least two cameras see 91% of the floor.</p>
         <ol>
-          <li><b>Visit</b>Measure the room, the light and the sight lines.</li>
-          <li><b>Install and calibrate</b>Every camera on one clock and one map.</li>
-          <li><b>Scripted pilot</b>Five to ten volunteers follow a known script, so errors show.</li>
-          <li><b>Real visitors</b>With their consent. Measurements are kept. Video is deleted or blurred.</li>
+          <li><b>Measure the room</b>Its size, its light, and what each camera would see.</li>
+          <li><b>Set up the cameras</b>All of them on one clock and one map.</li>
+          <li><b>Test with volunteers</b>Five to ten people follow a known script, so errors show.</li>
+          <li><b>Real visitors</b>Only with their consent. Measurements are kept. Video is deleted or blurred.</li>
         </ol>
       </div>
       <figure>
@@ -461,7 +471,8 @@
         <figcaption><b>A</b> four face cameras at the foot of the wall, 0.4 m high. <b>B</b> two 360° cameras, 3.5 m up. <b>C</b> one wide camera at the back, 4 m up.</figcaption>
       </figure>
     </div>
-    <p class="mine measure" style="margin-top:40px"><strong>My part.</strong> I wrote the tracking, measuring and validation code, ran the tests, and drew up the camera plan and the pilot.</p>
+    </details>
+    <p class="mine measure" style="margin-top:40px"><strong>My part.</strong> I wrote the tracking, measuring and validation code, ran the tests, and drew up the camera plan and the test plan.</p>
   </div>
 </section>
 
@@ -470,15 +481,15 @@
   <div class="wrap">
     <div class="stack measure">
       <h2 id="wear-h">What carries over to sensors people wear</h2>
-      <p class="lead">A watch, a pair of glasses and an earbud run into the same problems as a car or a museum. Here is what I have built or measured for each one.</p>
+      <p class="lead">A watch, a pair of glasses and an earbud run into the same problems as a car or a museum. Here is what I have built or measured for each problem.</p>
     </div>
     <ul class="fails">
-      <li><h3>The model meets someone new</h3><p>My driver models are judged on people who were not in the training data. That is how I could see, in the replay above, that the driver's body signals added nothing measurable. I put that on the screen.</p></li>
-      <li><h3>Wrist, ear and camera keep their own time</h3><p>HiLAS lines up a watch, an ear-EEG headset, two cameras and the car's data on one clock, ten times a second.</p></li>
-      <li><h3>Sensors drop out</h3><p>Every reading carries its age and a validity flag. A gap stays a gap, on screen and in the data. It is never quietly filled in.</p></li>
+      <li><h3>It has to work for someone new</h3><p>My driver models are tested only on people who were not in the training data. Otherwise a model can look good just because it already knows the person.</p></li>
+      <li><h3>Every device has its own clock</h3><p>HiLAS lines up a watch, ear-EEG earbuds, two cameras and the car's data on one clock, ten times a second.</p></li>
+      <li><h3>Sensors stop sending</h3><p>Every reading carries its age and a flag that says whether it is still valid. A gap stays a gap, on screen and in the data. It is never quietly filled in.</p></li>
       <li><h3>Normal is personal</h3><p>Signals are compared with the driver's own range for this kind of place, learned during the drive.</p></li>
-      <li><h3>The device is small</h3><p>The three driving models need about 4 milliseconds per prediction on one CPU thread. The on-board software runs on an NVIDIA Jetson.</p></li>
-      <li><h3>The signal is weaker than it looks</h3><p>Before building on heart rate from video, I checked it against a finger sensor. Clean video was off by 1.4 beats per minute on average. After one ordinary compression step it was off by 22.</p></li>
+      <li><h3>The computer is small</h3><p>The three driving models need about 4 milliseconds per prediction on one CPU thread. The on-board software runs on an NVIDIA Jetson, a small computer built for robots and vehicles.</p></li>
+      <li><h3>A number on a screen can still be wrong</h3><p>Before building on heart rate from video, I checked it against a finger sensor. Clean video was off by 1.4 beats per minute on average. After one ordinary compression step it was off by 22.</p></li>
       <li><h3>What I want to work on next</h3><p>Learning from many sensors, then keeping most of the benefit when a person wears only one: a watch today, glasses tomorrow. I haven't built this yet. It is where my work is heading.</p></li>
     </ul>
   </div>
@@ -490,12 +501,13 @@
     <div class="split wide-l">
       <div class="stack">
         <h2 id="agents-h">When AI agents meet, do they behave like us?</h2>
-        <p class="lead">People act differently in a group, and differently again online. Social psychology has studied this for decades. We put the same questions to AI agents, and compare what they do with what people do.</p>
+        <p class="lead">We don't know yet. People act differently in a group, and differently again online, and social psychology has studied this for decades. We put the same questions to AI agents, and compare what they do with what people do.</p>
+        <p>An AI agent is a language model, the kind of AI behind ChatGPT, that has been given a role and a task. The first step was to find a fair way to question one, and that became our first paper on this.</p>
         <p>This is cyberpsychology, the study of people online, carried over to machines. I work on it with Rosanna Guadagno and Rodrigo Ortega-Casellas (University of Oulu) and Judd Bradbury (University of Texas at Dallas). My special interest is the agents, and the social behaviour that appears when many of them act together.</p>
       </div>
       <dl class="spr">
         <div class="s"><dt>Situation</dt><dd>The question before, the role it was given, the other agents around it.</dd></div>
-        <div class="p"><dt>Person</dt><dd>Here, an AI agent, measured with questionnaires written for people.</dd></div>
+        <div class="p"><dt>Person</dt><dd>In place of a person, an AI agent, answering questionnaires written for people.</dd></div>
         <div class="r"><dt>Response</dt><dd>What it answers, and what it refuses to answer.</dd></div>
       </dl>
     </div>
@@ -507,7 +519,7 @@
       </div></li>
       <li><span class="state">Submitted</span><div>
         <h3>The identity of a model</h3>
-        <p>A framework for profiling the identity of a large language model.</p>
+        <p>A framework for describing what sets one language model apart from another.</p>
       </div></li>
       <li><span class="state">Submitted</span><div>
         <h3>The personality of a model</h3>
@@ -531,7 +543,7 @@
   <div class="wrap">
     <div class="stack measure">
       <h2 id="papers-h">Papers</h2>
-      <p>Nine peer-reviewed papers since 2025. The first HiLAS paper was best paper runner-up at the IEEE PerCom PhD Forum 2026.</p>
+      <p>Nine peer-reviewed papers since 2025, four of them as first author. The first HiLAS paper was best paper runner-up at the IEEE PerCom PhD Forum 2026.</p>
     </div>
     <div class="filters" role="group" aria-label="Show papers about">
       <button type="button" data-f="all" aria-pressed="true">All</button>
@@ -568,7 +580,7 @@
             <h4><a href="https://doi.org/10.1007/978-3-032-28819-6_18">Multimodal Driver State Monitoring in a Simulated Environment: A Health-Oriented, Human-in-the-Loop Evaluation</a></h4>
             <p class="by"><b>P. Rathnayake</b>, S. Gamage, A.-P. Törmänen, E. Peltonen</p>
             <p class="in">NCDHWS 2026, Springer CCIS, pages 280–296</p>
-            <p class="gist">A simulator pilot. EEG caught quick mental changes, wearables showed slower fatigue and stress trends, and posture showed how drivers adapted.</p>
+            <p class="gist">A first study in a driving simulator. EEG caught quick mental changes, wearables showed slower fatigue and stress trends, and posture showed how drivers adapted.</p>
             <div class="get"><a href="https://link.springer.com/content/pdf/10.1007/978-3-032-28819-6_18.pdf">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@incollection{rathnayake2026multimodal,
   author    = {Rathnayake, Prabhash and Gamage, Sameera and T{\"o}rm{\"a}nen, Akke-Pekka and Peltonen, Ella},
   title     = {Multimodal Driver State Monitoring in a Simulated Environment: A Health-Oriented, Human-in-the-Loop Evaluation},
@@ -627,7 +639,7 @@
           <div>
             <h4><a href="https://doi.org/10.1016/j.jss.2026.113086">Software-defined vehicle ecosystems in transformation</a></h4>
             <p class="by">H. Hietala, N. Tripathi, <b>P. Rathnayake</b>, Y. Xu, T. Päivärinta, E. Peltonen</p>
-            <p class="in">Journal of Systems and Software 244, 113086</p>
+            <p class="in">Journal of Systems and Software 244, 113086. February 2027 issue, already online.</p>
             <p class="gist">A systematic review of how the industry around software-defined cars is changing.</p>
             <div class="get"><a href="https://arxiv.org/pdf/2604.16319">Free PDF</a><details class="cite"><summary>Cite</summary><pre tabindex="0">@article{hietala2027software,
   author  = {Hietala, Heidi and Tripathi, Nirnaya and Rathnayake, Prabhash and Xu, Yueqiang and P{\"a}iv{\"a}rinta, Tero and Peltonen, Ella},
@@ -717,18 +729,18 @@
     </div>
     <p class="soft" style="border-top:1px solid var(--line);padding-top:16px">My MSc thesis (University of Oulu, 2024) was a case study of what stops organisations from adopting large language models.</p>
 
-    <div class="sub">
+    <div class="sub" id="unpublished">
       <h3>Submitted and in preparation</h3>
       <ul class="prep">
         <li class="lead-paper">
-          <h4>What 37 drivers' bodies say on a real road</h4>
-          <p>First author, prepared for IMWUT, the ACM journal on interactive, mobile, wearable and ubiquitous technologies. More than 19 hours of driving on a 22 km route through Oulu, with a watch, ear-EEG, a cabin camera and vehicle data. Which signals say something reliable about a driver the model has never met? How much does a personal baseline help? The drive replay on this page comes from this study.</p>
+          <span class="state">In preparation</span><h4>What 37 drivers' signals say on a real road</h4>
+          <p>First author, written for IMWUT, the ACM journal on interactive, mobile, wearable and ubiquitous technologies. More than 19 hours of driving on a 22 km route through Oulu, with a watch, ear-EEG, a cabin camera and vehicle data. Which signals say something reliable about a driver the model has never met? How much does a personal baseline help? The drive replay on this page comes from this study.</p>
         </li>
-        <li><h4>The in-car system</h4><p>How the sensors, the shared context and the agent fit together, and how fast each step has to be. First author.</p></li>
-        <li><h4>Which jobs should an AI agent hold?</h4><p>What to hand to a language model in a moving car, and what to keep in ordinary code.</p></li>
-        <li><h4>Human state as a software interface</h4><p>Two papers with Ella Peltonen: a clear contract for sharing human state between apps, and drivers' reactions as a sensor for the road itself.</p></li>
-        <li><h4>Trust in route advice</h4><p>A study with the TrustRoute team on when people follow what a navigation app tells them.</p></li>
-        <li><h4>The identity and personality of language models</h4><p>Two papers, both submitted. Led by Judd Bradbury, with Rosanna Guadagno. <a href="#agents">More about this work</a>.</p></li>
+        <li><span class="state">In preparation</span><h4>The in-car system</h4><p>How the sensors, the shared context and the agent fit together, and how fast each step has to be. First author.</p></li>
+        <li><span class="state">In preparation</span><h4>Which jobs should an AI agent hold?</h4><p>What to hand to a language model in a moving car, and what to keep in ordinary code.</p></li>
+        <li><span class="state">In preparation</span><h4>Sharing the driver's state between apps</h4><p>Two papers with Ella Peltonen. One is about a standard way for apps in a car to share what they know about the driver. The other uses drivers' reactions to sense the road itself.</p></li>
+        <li><span class="state">Not yet published</span><h4>Trust in route advice</h4><p>A study with the TrustRoute team on when people follow what a navigation app tells them.</p></li>
+        <li><span class="state">Submitted</span><h4>The identity and personality of language models</h4><p>Two papers, led by Judd Bradbury, with Rosanna Guadagno. <a href="#agents">More about this work</a>.</p></li>
       </ul>
     </div>
   </div>
@@ -739,26 +751,27 @@
   <div class="wrap">
     <div class="stack measure">
       <h2 id="products-h">Two commercial products, programmed end to end by me</h2>
-      <p class="lead">I'm the sole programmer of both, from the data and the security to the interface, the tests and the hosting. This is what they do. How they do it stays with us.</p>
+      <p class="lead">I'm the sole programmer of both, from the data and the security to the interface, the tests and the hosting. This is what they do. How they work inside stays private.</p>
     </div>
 
     <article class="product">
       <figure>
-        <a href="https://nordforecast.si"><img class="full" src="assets/img/nordforecast-terminal.webp" width="2000" height="1250" loading="lazy" alt="NordForecast in its advanced view: a price chart with the forecast range for the coming hours, a market list on the left, and the reasons behind the forecast on the right."></a>
-        <figcaption>The advanced view. There is a simple one for people who only need the answer.</figcaption>
+        <a href="https://nordforecast.si"><img class="full" src="assets/img/nordforecast-simple.webp" width="2000" height="1250" loading="lazy" alt="NordForecast in its simple view: the electricity price of the last two days, a dashed line marking now, and a shaded band showing where the price is expected to go next. On the right, the low, expected and high price and the reasons behind them."></a>
+        <figcaption>The dashed line is now. The shaded band is the forecast: about eight in ten real prices should land inside it. This is the simple view, and traders have an advanced one. <a href="assets/img/nordforecast-simple.webp">Open the picture in full size</a>.</figcaption>
       </figure>
       <div class="stack">
-        <h3>NordForecast</h3>
-        <p>Companies that buy and sell electricity commit to a plan in advance. When the real amount is different, the gap is settled at the imbalance price, and that price can jump within minutes. NordForecast shows where it is likely to go over the next ten hours.</p>
+        <h3>NordForecast: machine learning for a price that jumps</h3>
+        <p>Companies that buy and sell electricity commit to a plan the day before. When the real amount is different, the gap is bought or sold at another price, the imbalance price, and that price can jump within minutes. NordForecast shows where it is likely to go over the coming hours.</p>
+        <p>It is a complex job for machine learning. The big jumps are rare, so there are few to learn from. Weather, demand, power plants and neighbouring markets all pull at the price at once. And a single number would nearly always be a little wrong, so the forecast also has to say how sure it is.</p>
         <ul class="bullets">
           <li>A low, an expected and a high price for every step ahead.</li>
-          <li>The chance of a costly move above or below the day-ahead price, with a plain risk signal.</li>
+          <li>The chance of a costly jump above or below the price agreed the day before, with a plain risk signal.</li>
           <li>The reasons behind each forecast, in words a trader can check.</li>
-          <li>A public track record that scores every forecast against simple benchmarks, on good days and bad ones.</li>
+          <li>A public track record that scores every forecast against simple guesses, on good days and bad ones.</li>
           <li>English, Finnish and Swedish. Finland and Norway now, Sweden and Estonia in preview.</li>
         </ul>
-        <p>It began at a hackathon in November 2026 and is now a preview release, open for pilots.</p>
-        <p class="mine"><strong>My part.</strong> Sole programmer.</p>
+        <p>It began at a hackathon in November 2026. It is now an early version, a preview release, open for trials.</p>
+        <p class="mine"><strong>My part.</strong> Sole programmer, from the data and the machine learning to the app and its hosting.</p>
         <p><a class="button" href="https://nordforecast.si">Visit nordforecast.si</a></p>
       </div>
     </article>
@@ -776,26 +789,30 @@
           <li>The person reporting and the case handler can keep talking, and the reporter stays anonymous.</li>
           <li>The deadlines set by law are tracked, with reminders.</li>
           <li>AI suggests a priority and a summary. A person decides.</li>
-          <li>English, Finnish and Swedish, access by role, hosted in the EU.</li>
+          <li>English, Finnish and Swedish. Each person sees only what their role allows. Hosted in the EU.</li>
         </ul>
         <p class="mine"><strong>My part.</strong> Sole programmer.</p>
         <p><a class="button" href="https://custodiawhistle.fi">Visit custodiawhistle.fi</a></p>
       </div>
     </article>
 
-    <div class="sub">
+    <div class="sub" id="trustroute">
+      <h2 class="more">Also mine: an app, a health startup and a gemstone house</h2>
       <div class="split wide-r">
         <div class="stack">
           <h3>TrustRoute: a navigation app that explains itself</h3>
-          <p>TrustRoute compares up to eight routes from several engines and scores each one for safety, using live road weather from the Finnish Meteorological Institute and Digitraffic. You can ask Aria, the assistant, why one route is better. The voice has five settings, from silent to a chatty friend.</p>
+          <p>TrustRoute is a research app, so it is not for sale. It compares up to eight routes from several map services and gives each one a rough safety score, using live road weather from the Finnish Meteorological Institute and Digitraffic, Finland's open traffic data. You can ask Aria, the assistant, why one route is better. The app's own voice has five settings, from silent to a chatty friend.</p>
           <p>It is also the phone side of HiLAS, where it receives the driver's state from the car.</p>
           <p class="mine"><strong>My part.</strong> I wrote the app. The study of how far people trust its advice is team work.</p>
         </div>
+        <div>
         <div class="phones">
           <img src="assets/img/trustroute-advisor.webp" width="540" height="1200" loading="lazy" alt="TrustRoute compares routes and gives each a safety score out of 100.">
-          <img src="assets/img/trustroute-aria.webp" width="540" height="1200" loading="lazy" alt="Aria, the assistant, says which of eight routes it recommends and invites questions.">
           <img src="assets/img/trustroute-navigation.webp" width="540" height="1200" loading="lazy" alt="Turn-by-turn navigation on a map in Oulu.">
+          <img src="assets/img/trustroute-limits.webp" width="540" height="1200" loading="lazy" alt="Speed limits and speed cameras marked on the map along the route.">
           <img src="assets/img/trustroute-voice.webp" width="540" height="1200" loading="lazy" alt="A slider sets how much the voice guidance talks, from off to a friend.">
+        </div>
+        <p class="soft small" style="margin-top:12px">The app compares routes, guides you turn by turn, marks speed limits and speed cameras, and lets you choose how much it talks. On this 277 km trip, the best route scored only 47 out of 100 for safety, and the app says so.</p>
         </div>
       </div>
     </div>
@@ -804,8 +821,8 @@
       <li class="stack">
         <h3>SPTechlabs and iHealth</h3>
         <p>SPTechlabs is the company I co-founded, and I built its website. Our project iHealth helps find diabetic eye disease from photographs of the retina, before sight is lost.</p>
-        <p>We are part of the <a href="https://www.oulu.fi/en/projects/oyster-health-and-life-science-incubator">OYSTER incubator</a>, Oulu's programme for health and life science startups. We finished its pre-incubator in 2025.</p>
-        <p><strong>My part.</strong> Co-founder and solution architect of iHealth, and the one on stage: I delivered <a href="#awards">both winning pitches</a>. Sameera Gamage leads the AI engineering.</p>
+        <p>We are part of the <a href="https://www.oulu.fi/en/projects/oyster-health-and-life-science-incubator">OYSTER incubator</a>, Oulu's programme for health and life science startups. We finished its first stage, the pre-incubator, in 2025.</p>
+        <p><strong>My part.</strong> Co-founder and solution architect of iHealth: I design how the whole system fits together. I'm also the one on stage, and I delivered <a href="#awards">our two winning pitches</a>. Sameera Gamage leads the AI engineering.</p>
         <p><a href="https://sptechlabs.si">sptechlabs.si</a></p>
         <a href="https://sptechlabs.si" tabindex="-1" aria-hidden="true"><img class="full" src="assets/img/sptechlabs.webp" width="1200" height="750" loading="lazy" alt=""></a>
       </li>
@@ -825,18 +842,18 @@
   <div class="wrap">
     <div class="stack measure">
       <h2 id="awards-h">Two winning pitches, and one from a hole in the ice</h2>
-      <p class="lead">Both times our startup took first place, I delivered the winning pitch.</p>
+      <p class="lead">A pitch is a short talk to win people over for an idea. I delivered both of these for SPTechlabs, our startup, and both took first place.</p>
     </div>
     <div class="duo won">
       <article>
         <img src="assets/img/slush-oulu-pitch.webp" width="1200" height="800" loading="lazy" alt="Prabhash Rathnayake on stage during the winning pitch at the Slush Oulu side event.">
-        <h3>First place, Slush Oulu 2025</h3>
-        <p><b>I delivered the winning pitch.</b> Community side event in Oulu, €1,000 for iHealth.</p>
+        <h3>First place, Slush Oulu side event 2025</h3>
+        <p><b>I delivered the winning pitch.</b> €1,000 for iHealth, at the Oulu side event of Slush, Finland's big startup conference.</p>
       </article>
       <article>
         <img src="assets/img/hehku-first-prize.webp" width="1200" height="877" loading="lazy" alt="Four people holding the Hehku first place board: €500 and a ticket to Arctic15.">
         <h3>First place, Arktinen Hehku 2026</h3>
-        <p><b>I delivered the winning pitch.</b> Pitching competition in Salla, Lapland. €500 and a ticket to Arctic15.</p>
+        <p><b>I delivered the winning pitch.</b> €500 and a ticket to Arctic15, a startup event in Helsinki. Held in Salla, Lapland, and judged by Peter Vesterbacka, known from Angry Birds.</p>
       </article>
     </div>
   </div>
@@ -865,7 +882,7 @@
         <li><time>2024</time><div><b>First place, Kickstart business idea competition</b><span>University of Oulu.</span></div></li>
         <li><time>2024</time><div><b>Health and Wellness Technology award</b><span>From the OYSTER incubator in the Kickstart finals, for an AI baby-monitoring app.</span></div></li>
         <li><time>2024</time><div><b>Second place, Hack4Health Oulu</b><span>An app that predicts asthma triggers.</span></div></li>
-        <li><time>2022</time><div><b>Innovative Value Creator</b><span>HCL Technologies.</span></div></li>
+        <li><time>2022</time><div><b>Innovative Value Creator</b><span>Employee award at HCL Technologies.</span></div></li>
       </ol>
       <figure class="shot"><img src="assets/img/slush-oulu-first-prize.webp" width="1200" height="800" loading="lazy" alt="Receiving the €1,000 first prize cheque on stage."><figcaption>First prize at the Slush Oulu side event, 2025</figcaption></figure>
     </div>
@@ -877,7 +894,7 @@
   <div class="wrap">
     <div class="stack measure">
       <h2 id="exp-h">From elephant fences to 5G to human sensing</h2>
-      <p class="lead">About me, in one line: I have followed signals for ten years. On circuit boards, from satellites, across a country's mobile network, through the cloud, and now from people.</p>
+      <p class="lead">In Sri Lanka I helped design an electric fence that keeps elephants and villages safely apart. I have followed signals ever since: on circuit boards, from satellites, across a country's mobile network, through the cloud, and now from people.</p>
     </div>
     <ol class="path" aria-label="The fields I have worked in, by year">
       <li><time>2016</time><b>Electronics</b><span>Electronic system designer</span></li>
@@ -891,20 +908,20 @@
       <div>
         <h3>Where I have worked</h3>
         <ul class="jobs" style="margin-top:14px">
-          <li><span class="when">2025–now</span><div><b>PhD researcher</b><p>University of Oulu, Finland, M3S research unit. Human-aware software-defined vehicles, supervised by Ella Peltonen.</p></div></li>
+          <li><span class="when">2025–now</span><div><b>PhD researcher</b><p>University of Oulu, Finland, M3S research unit. Cars whose software takes the driver into account (human-aware software-defined vehicles). Supervised by Ella Peltonen.</p></div></li>
           <li><span class="when">Now</span><div><b>Co-founder and co-owner</b><p>SPTechlabs, now in the OYSTER incubator with iHealth, and Ceyora Gems, a house of gemstones and jewellery.</p></div></li>
           <li><span class="when">2024</span><div><b>5G measurement for self-driving cars</b><p>Research project worker, University of Oulu, 6G Visible project. Measured mobile networks around Oulu and built datasets from the results.</p></div></li>
           <li><span class="when">2021–2023</span><div><b>Cloud and infrastructure specialist</b><p>HCL Technologies. Level 2 team leader for Procter &amp; Gamble. Built KPI dashboards and health reports, ran the ServiceNow integration and trained the team.</p></div></li>
           <li><span class="when">2018–2021</span><div><b>Radio frequency planning and optimisation engineer</b><p>ZTE, Sri Lanka. The frequency plan for Hutch's whole national network, and its 2G, 3G and 4G performance. Coordinated its most urgent incidents for over a year, then moved to the Mobitel project.</p></div></li>
           <li><span class="when">2017–2018</span><div><b>Satellite broadcasting engineer, trainee</b><p>Dish TV Lanka. Watched over satellite downlinks, video compression and high-power amplifiers.</p></div></li>
-          <li><span class="when">2016–2018</span><div><b>Electronic system designer</b><p>Research assistant, Arthur C. Clarke Institute, Sri Lanka. Circuits and embedded code: a patented method for recording true RMS voltage, a fence that keeps elephants and villages safely apart, irrigation control, and a PC oscilloscope for rural schools.</p></div></li>
+          <li><span class="when">2016–2018</span><div><b>Electronic system designer</b><p>Research assistant, Arthur C. Clarke Institute, Sri Lanka. Circuits and embedded code: a patented method for measuring voltage, a fence that keeps elephants and villages safely apart, irrigation control, and a PC oscilloscope for rural schools.</p></div></li>
           <li><span class="when">2015–2017</span><div><b>First steps</b><p>Security and surveillance systems at Fentons, then telecom engineering at Sri Lanka Mobitel, both as a trainee.</p></div></li>
         </ul>
       </div>
       <div>
         <h3>Certifications</h3>
         <ul class="jobs" style="margin-top:14px">
-          <li class="old"><span class="when">2016</span><div><b>Oracle Certified Professional, Java SE 6 Programmer</b><p>Yes, Java 6: the one from 2006. I have been writing code for a while.</p></div></li>
+          <li class="old"><span class="when">2016</span><div><b>Oracle Certified Professional, Java SE 6 Programmer</b><p>Java 6 came out in 2006. I have been writing code for a while.</p></div></li>
           <li><span class="when">2023</span><div><b>IBM Data Warehouse Engineer</b><p>Professional certificate, eight courses.</p></div></li>
           <li><span class="when">2024</span><div><b>Google Analytics</b></div></li>
           <li><span class="when">Microsoft</span><div><b>Azure AI Fundamentals (AI-900)</b></div></li>
@@ -913,16 +930,16 @@
         <ul class="jobs" style="margin-top:14px">
           <li><span class="when">2025–2029</span><div><b>PhD, Computer Science</b><p>University of Oulu</p></div></li>
           <li><span class="when">2023–2024</span><div><b>MSc, Information Processing Science</b><p>Business Analytics, University of Oulu. Grade average 4.4 of 5.</p></div></li>
-          <li><span class="when">2018–2020</span><div><b>BSc (Hons), Computer Networks</b><p>University of Wolverhampton</p></div></li>
+          <li><span class="when">2018–2020</span><div><b>BSc (Hons), Computer Networks</b><p>University of Wolverhampton. Finished while working at ZTE.</p></div></li>
           <li><span class="when">2016–2018</span><div><b>Professional Diploma in Software Engineering</b><p>Scottish Qualifications Authority</p></div></li>
           <li><span class="when">2014–2018</span><div><b>National Diploma in Engineering Sciences</b><p>Electronics and telecommunications, IET Sri Lanka</p></div></li>
         </ul>
         <h3 style="margin-top:44px">What I work with</h3>
         <dl class="skills" style="margin-top:14px">
           <div><dt>Sensing</dt><dd>Smartwatches, ear-EEG, cabin and road cameras, camera pulse (rPPG), CAN bus, synchronisation, personal baselines</dd></div>
-          <div><dt>Models</dt><dd>PyTorch, pose, face and tracking models, tests on unseen people, language-model agents</dd></div>
+          <div><dt>Models</dt><dd>PyTorch, pose, face and tracking models, tests on unseen people, forecasts that state their uncertainty, language-model agents</dd></div>
           <div><dt>On the device</dt><dd>ROS 2, NVIDIA Jetson, COVESA VSS, Eclipse KUKSA, embedded programming, circuit design</dd></div>
-          <div><dt>Languages</dt><dd>Python, JavaScript, Java (Oracle certified), C++, R, MATLAB, SQL</dd></div>
+          <div><dt>Programming languages</dt><dd>Python, JavaScript, Java (Oracle certified), C++, R, MATLAB, SQL</dd></div>
           <div><dt>Data</dt><dd>Kafka, Airflow, Power BI, Tableau, SAS, Azure (AI-900)</dd></div>
           <div><dt>Research</dt><dd>Study design, quantitative and qualitative methods, NVivo, SPSS</dd></div>
         </dl>
@@ -943,7 +960,7 @@
       <li><a href="https://orcid.org/0009-0007-9894-1579">ORCID</a></li>
       <li><a href="https://github.com/Prabhash-Rathnayake">GitHub</a></li>
     </ul>
-    <p class="fine">This page sets no cookies and tracks nobody. The Polar Bear pitch loads from YouTube only when you press play. Number plates in the drive videos are blurred, and the recorded driver appears only as a stick figure. The narrator in the films is an AI voice. Set in Overpass.</p>
+    <p class="fine">This page sets no cookies and tracks nobody. The Polar Bear pitch loads from YouTube only when you press play. Number plates in the drive videos are blurred, and the recorded driver appears only as a stick figure. The narrator in the films is an AI voice. Typeface: Overpass.</p>
   </div>
 </footer>
 </body>

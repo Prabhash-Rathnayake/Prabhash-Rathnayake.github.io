@@ -43,16 +43,16 @@
     var LO = 40, HI = 130;
     var modes = [
       { lo: 60, hi: 100, band: 'Adults at rest: 60 to 100',
-        s: 'Ignored.', p: 'Ignored. This range is for every adult.',
+        s: 'Not looked at.', p: 'Not looked at. This range is for every adult.',
         inside: 'Normal. Nothing to report.', above: 'High for an adult at rest. Flag it.', below: 'Low for an adult at rest. Flag it.' },
       { lo: 56, hi: 74, band: 'This person: 56 to 74',
-        s: 'Ignored.', p: 'Usually between 56 and 74.',
+        s: 'Not looked at.', p: 'Usually between 56 and 74.',
         inside: 'Normal for this person. Nothing to report.', above: 'High for this person. Flag it.', below: 'Low for this person. Flag it.' },
       { lo: 72, hi: 94, band: 'This person, here: 72 to 94',
         s: 'A busy junction in heavy rain.', p: 'In moments like this, usually between 72 and 94.',
         inside: 'Normal for this person, here. Stay quiet.', above: 'High, even for this moment. Worth a gentle check.', below: 'Unusually low for this moment. Check the sensor first.' }
     ];
-    var mode = 0, input = $('input', strip), band = $('.band', strip), label = $('.band b', strip), stem = $('.stem', strip);
+    var mode = 2, input = $('input', strip), band = $('.band', strip), label = $('.band b', strip), stem = $('.stem', strip);
     var out = { s: $('#r-s'), p: $('#r-p'), r: $('#r-r') }, title = $('#r-bpm'), picks = $$('.compare button');
     var pct = function (v) { return (v - LO) / (HI - LO) * 100; };
     var draw = function () {
