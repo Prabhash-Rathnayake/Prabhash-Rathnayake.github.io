@@ -196,6 +196,7 @@ figcaption { margin-top: 10px; font-size: 0.92rem; line-height: 1.5; color: var(
 .pane video { width: 100%; aspect-ratio: 16 / 9; background: #0B1419; border-radius: 3px; }
 .pane h3 { font-size: 1.22rem; }
 .pane p { margin-top: 10px; font-size: 0.98rem; line-height: 1.52; color: var(--deep-soft); }
+.pane p a { text-decoration-color: var(--deep-soft); }
 .chapters { margin-top: 18px; border-top: 1px solid var(--deep-line); }
 .chapters button { display: grid; grid-template-columns: 3.1em 1fr; gap: 8px; width: 100%; padding: 11px 0 8px; border-bottom: 1px solid var(--deep-line); font-size: 0.98rem; line-height: 1.4; }
 .chapters button:hover { background: var(--deep-2); }
